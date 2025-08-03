@@ -1,0 +1,6698 @@
+[
+  {
+    "codigo": "7896061980060",
+    "nome": "Absorvente Noturno Com Abas Ladysoft",
+    "preco": 6.3,
+    "estoque": 0,
+    "valorVenda": 9.3,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7506339394535",
+    "nome": "Absorvente Noturno G Azul Always",
+    "preco": 7.35,
+    "estoque": 2,
+    "valorVenda": 9.99,
+    "lucro": 2.64
+  },
+  {
+    "codigo": "7506339394603",
+    "nome": "Absorvente Noturno G Rosa Always",
+    "preco": 7.35,
+    "estoque": 2,
+    "valorVenda": 9.99,
+    "lucro": 2.64
+  },
+  {
+    "codigo": "7500435127226",
+    "nome": "Absorvente P Azul Always",
+    "preco": 3.65,
+    "estoque": 2,
+    "valorVenda": 5.99,
+    "lucro": 2.34
+  },
+  {
+    "codigo": "7896007540600",
+    "nome": "Absorvente Sem Abas Intimus",
+    "preco": 3.99,
+    "estoque": 0,
+    "valorVenda": 5.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896061980039",
+    "nome": "Absorvente Sem Abas Ladysoft",
+    "preco": 2.99,
+    "estoque": 0,
+    "valorVenda": 5.99,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7500435127240",
+    "nome": "Absorvente Suave Always",
+    "preco": 3.65,
+    "estoque": 1,
+    "valorVenda": 5.99,
+    "lucro": 2.34
+  },
+  {
+    "codigo": "7896046580636",
+    "nome": "Açafrão Da Terrinha 30g",
+    "preco": 4.0,
+    "estoque": 1,
+    "valorVenda": 5.0,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898181475280",
+    "nome": "Açaí Polpa Norte 1,5L",
+    "preco": 34.9,
+    "estoque": 1,
+    "valorVenda": 36.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896594973584",
+    "nome": "Açaí Split 1,5l",
+    "preco": 22.9,
+    "estoque": 0,
+    "valorVenda": 24.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7898964049530",
+    "nome": "Açaí Tuira 1,02l",
+    "preco": 7.99,
+    "estoque": 5,
+    "valorVenda": 10.0,
+    "lucro": 2.01
+  },
+  {
+    "codigo": "7898409951404",
+    "nome": "Achocolatado Ovomaltine 300g",
+    "preco": 13.99,
+    "estoque": 2,
+    "valorVenda": 15.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7894321711171",
+    "nome": "Achocolatado Toddy 200g",
+    "preco": 6.19,
+    "estoque": 2,
+    "valorVenda": 6.99,
+    "lucro": 0.8
+  },
+  {
+    "codigo": "7892840819507",
+    "nome": "Achocolatado Toddy 370g",
+    "preco": 10.6,
+    "estoque": 0,
+    "valorVenda": 13.6,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7892840819170",
+    "nome": "Achocolatado Toddy 750g",
+    "preco": 17.49,
+    "estoque": 2,
+    "valorVenda": 19.49,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896894900068",
+    "nome": "Açúcar Cristal CaravelaS 1Kg",
+    "preco": 3.69,
+    "estoque": 0,
+    "valorVenda": 5.69,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896894900235",
+    "nome": "Açúcar Cristal Demerara Caravelas",
+    "preco": 4.79,
+    "estoque": 3,
+    "valorVenda": 7.99,
+    "lucro": 3.2
+  },
+  {
+    "codigo": "7898187830052",
+    "nome": "Açúcar Cristal SantaIsabel 5Kg",
+    "preco": 18.1,
+    "estoque": 4,
+    "valorVenda": 21.1,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7898497686059",
+    "nome": "Açúcar Cristal Select 1kg",
+    "preco": 3.85,
+    "estoque": 8,
+    "valorVenda": 4.99,
+    "lucro": 1.14
+  },
+  {
+    "codigo": "7898460934286",
+    "nome": "Açúcar Cristal Select 5kg",
+    "preco": 17.79,
+    "estoque": 4,
+    "valorVenda": 19.9,
+    "lucro": 2.11
+  },
+  {
+    "codigo": "7891959014612",
+    "nome": "Açúcar Cristal União 1k",
+    "preco": 4.39,
+    "estoque": 11,
+    "valorVenda": 5.39,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896086421876",
+    "nome": "Açúcar Extra Fino Pateko 1kg",
+    "preco": 3.89,
+    "estoque": 14,
+    "valorVenda": 4.99,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7891910000197",
+    "nome": "Açúcar Refinado União 1Kg",
+    "preco": 4.49,
+    "estoque": 9,
+    "valorVenda": 5.49,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7908077429935",
+    "nome": "Agenda Grande 25 Faroni",
+    "preco": 59.9,
+    "estoque": 3,
+    "valorVenda": 62.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7894900531008",
+    "nome": "Água com Gás Crystal 500ml",
+    "preco": 2.19,
+    "estoque": 3,
+    "valorVenda": 4.0,
+    "lucro": 1.81
+  },
+  {
+    "codigo": "7896000593764",
+    "nome": "Água de Coco Puro Coco Maguary 180ml",
+    "preco": 2.98,
+    "estoque": 9,
+    "valorVenda": 3.99,
+    "lucro": 1.01
+  },
+  {
+    "codigo": "7894900530032",
+    "nome": "Água Mineral Crystal 1,5l",
+    "preco": 3.09,
+    "estoque": 7,
+    "valorVenda": 6.0,
+    "lucro": 2.91
+  },
+  {
+    "codigo": "7898610300039",
+    "nome": "Água Mineral Natural 1,5L",
+    "preco": 1.79,
+    "estoque": 8,
+    "valorVenda": 4.0,
+    "lucro": 2.21
+  },
+  {
+    "codigo": "7898497686011",
+    "nome": "Água Mineral Select 1,5l",
+    "preco": 1.89,
+    "estoque": 4,
+    "valorVenda": 4.0,
+    "lucro": 2.11
+  },
+  {
+    "codigo": "7898628840411",
+    "nome": "Água Mineral Serra Negra 1,5l",
+    "preco": 1.69,
+    "estoque": 0,
+    "valorVenda": 4.0,
+    "lucro": 2.31
+  },
+  {
+    "codigo": "7896984205103",
+    "nome": "Água Passa Quatro com Gás 510ml",
+    "preco": 1.2,
+    "estoque": 12,
+    "valorVenda": 2.5,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7898479203809",
+    "nome": "Água Sanitária D Visão 1L",
+    "preco": 2.49,
+    "estoque": 10,
+    "valorVenda": 3.49,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898497685038",
+    "nome": "Água Sanitária Select 1L",
+    "preco": 2.75,
+    "estoque": 1,
+    "valorVenda": 3.55,
+    "lucro": 0.8
+  },
+  {
+    "codigo": "7898497685045",
+    "nome": "Água Sanitária Select 2L",
+    "preco": 3.99,
+    "estoque": 1,
+    "valorVenda": 4.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896381502102",
+    "nome": "Água Sanitária Tay 1L",
+    "preco": 2.29,
+    "estoque": 0,
+    "valorVenda": 3.99,
+    "lucro": 1.7
+  },
+  {
+    "codigo": "7894900680508",
+    "nome": "Água Sprite 510ml",
+    "preco": 3.39,
+    "estoque": 6,
+    "valorVenda": 6.0,
+    "lucro": 2.61
+  },
+  {
+    "codigo": "7898288820143",
+    "nome": "Álcool em Gel Flops",
+    "preco": 7.75,
+    "estoque": 1,
+    "valorVenda": 9.55,
+    "lucro": 1.8
+  },
+  {
+    "codigo": "7896090704545",
+    "nome": "Álcool Gel Copéralcool 500g",
+    "preco": 10.5,
+    "estoque": 0,
+    "valorVenda": 13.5,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7896090700769",
+    "nome": "Álcool Líquido Roxo Coperalcool 1L",
+    "preco": 10.9,
+    "estoque": 1,
+    "valorVenda": 13.99,
+    "lucro": 3.09
+  },
+  {
+    "codigo": "7896090703623",
+    "nome": "Álcool Líquido Verde Coperalcool  1L",
+    "preco": 10.9,
+    "estoque": 0,
+    "valorVenda": 13.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7898917671498",
+    "nome": "Álcool+Bircarbonato Tupi 1L",
+    "preco": 5.48,
+    "estoque": 2,
+    "valorVenda": 7.48,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896227620113",
+    "nome": "Algodão em Bolas Cottonbaby 50g",
+    "preco": 5.25,
+    "estoque": 2,
+    "valorVenda": 6.99,
+    "lucro": 1.74
+  },
+  {
+    "codigo": "7896235354451",
+    "nome": "Algodão em Rolo York 25g",
+    "preco": 5.25,
+    "estoque": 2,
+    "valorVenda": 7.25,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896098902400",
+    "nome": "Amaciante Aconchego Ypê 2L",
+    "preco": 8.99,
+    "estoque": 2,
+    "valorVenda": 10.49,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7506195143834",
+    "nome": "Amaciante Azul Claro Downy 500ml",
+    "preco": 10.9,
+    "estoque": 3,
+    "valorVenda": 12.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7899449496481",
+    "nome": "Amaciante Barbarex Azul 500ml",
+    "preco": 5.5,
+    "estoque": 2,
+    "valorVenda": 6.5,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7899449496498",
+    "nome": "Amaciante Concentrado Barbarex 500ml",
+    "preco": 5.5,
+    "estoque": 6,
+    "valorVenda": 6.5,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7506195143872",
+    "nome": "Amaciante Concentrado Downy 500ml",
+    "preco": 12.5,
+    "estoque": 1,
+    "valorVenda": 14.99,
+    "lucro": 2.49
+  },
+  {
+    "codigo": "7891242420557",
+    "nome": "Amaciante Concentrado Perfume Int. UAU",
+    "preco": 7.58,
+    "estoque": 6,
+    "valorVenda": 9.99,
+    "lucro": 2.41
+  },
+  {
+    "codigo": "7500435153867",
+    "nome": "Amaciante Concentrado Rosa Downy 1,5L",
+    "preco": 22.9,
+    "estoque": 0,
+    "valorVenda": 25.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7896098900390",
+    "nome": "Amaciante Concentrado Ypê Frescor das Flores",
+    "preco": 6.95,
+    "estoque": 2,
+    "valorVenda": 7.95,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7500435201292",
+    "nome": "Amaciante Intenso Downy 500ml",
+    "preco": 12.5,
+    "estoque": 1,
+    "valorVenda": 14.99,
+    "lucro": 2.49
+  },
+  {
+    "codigo": "7896098903032",
+    "nome": "Amaciante Intenso Ypê 2L",
+    "preco": 8.99,
+    "estoque": 0,
+    "valorVenda": 11.99,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7500435201278",
+    "nome": "Amaciante Perfume Intenso Downy 1,5L",
+    "preco": 22.9,
+    "estoque": 0,
+    "valorVenda": 25.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7500435160087",
+    "nome": "Amaciante Perfume Sofisticado Downy 450ml",
+    "preco": 12.5,
+    "estoque": 1,
+    "valorVenda": 14.99,
+    "lucro": 2.49
+  },
+  {
+    "codigo": "7896098900871",
+    "nome": "Amaciante Ypê Concentrado Liberdade 500ml",
+    "preco": 5.87,
+    "estoque": 6,
+    "valorVenda": 7.95,
+    "lucro": 2.08
+  },
+  {
+    "codigo": "7896490288812",
+    "nome": "Amido de Milho Kimimo 200g",
+    "preco": 4.29,
+    "estoque": 3,
+    "valorVenda": 5.49,
+    "lucro": 1.2
+  },
+  {
+    "codigo": "7894000010014",
+    "nome": "Amido Milho Maisena 200g",
+    "preco": 5.75,
+    "estoque": 5,
+    "valorVenda": 6.75,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7893500020318",
+    "nome": "Arroz Branco Biju 5kg",
+    "preco": 20.9,
+    "estoque": 0,
+    "valorVenda": 23.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7896786400102",
+    "nome": "Arroz Branco Dona Milú",
+    "preco": 14.8,
+    "estoque": 7,
+    "valorVenda": 19.9,
+    "lucro": 5.1
+  },
+  {
+    "codigo": "7896079431110",
+    "nome": "Arroz Branco Namorado 1k",
+    "preco": 3.9,
+    "estoque": 2,
+    "valorVenda": 5.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896584300352",
+    "nome": "Arroz Branco Saboroso 1Kg",
+    "preco": 4.53,
+    "estoque": 6,
+    "valorVenda": 6.53,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896584300031",
+    "nome": "Arroz Branco Saboroso 5Kg",
+    "preco": 22.69,
+    "estoque": 3,
+    "valorVenda": 24.9,
+    "lucro": 2.21
+  },
+  {
+    "codigo": "7896584301328",
+    "nome": "Arroz Parboilizado Saboroso 5kg",
+    "preco": 23.99,
+    "estoque": 2,
+    "valorVenda": 27.99,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7898910194680",
+    "nome": "Arroz Tipo 1 Select 1k",
+    "preco": 4.5,
+    "estoque": 3,
+    "valorVenda": 5.99,
+    "lucro": 1.49
+  },
+  {
+    "codigo": "7891167012103",
+    "nome": "Atum Defumado Ralado Gomes da Costa 170g",
+    "preco": 7.59,
+    "estoque": 2,
+    "valorVenda": 9.49,
+    "lucro": 1.9
+  },
+  {
+    "codigo": "7891167011748",
+    "nome": "Atum Ralado Gomes da Costa 170g",
+    "preco": 7.59,
+    "estoque": 2,
+    "valorVenda": 9.49,
+    "lucro": 1.9
+  },
+  {
+    "codigo": "7891000102626",
+    "nome": "Aveia Flocos Finos Nestle 170g",
+    "preco": 4.49,
+    "estoque": 2,
+    "valorVenda": 5499.0,
+    "lucro": 1.09
+  },
+  {
+    "codigo": "7891000102640",
+    "nome": "Aveia Flocos Nestle 170g",
+    "preco": 4.49,
+    "estoque": 3,
+    "valorVenda": 5.5,
+    "lucro": 1.01
+  },
+  {
+    "codigo": "7891000380994",
+    "nome": "Aveia Flocos Nestlé 450g",
+    "preco": 11.59,
+    "estoque": 2,
+    "valorVenda": 13.59,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7908435500078",
+    "nome": "Azeite Faisão 200ml",
+    "preco": 5.39,
+    "estoque": 2,
+    "valorVenda": 7.39,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "5601252102433",
+    "nome": "Azeite Verde Extra Virgem Galo 250ml",
+    "preco": 22.6,
+    "estoque": 0,
+    "valorVenda": 25.6,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "5601252231164",
+    "nome": "Azeite Verde Extra Virgem Galo 500ml",
+    "preco": 38.9,
+    "estoque": 1,
+    "valorVenda": 41.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "5601024826116",
+    "nome": "Azeite Vermelho Andorinha 250ml",
+    "preco": 20.9,
+    "estoque": 0,
+    "valorVenda": 23.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "5601252106288",
+    "nome": "Azeite Vermelho Galo 250ml",
+    "preco": 24.2,
+    "estoque": 1,
+    "valorVenda": 27.2,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7896183001896",
+    "nome": "Azeitona Verde Fatiada Rivoli 150g",
+    "preco": 5.79,
+    "estoque": 0,
+    "valorVenda": 7.29,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7908152301477",
+    "nome": "Azitonas Verde Fatida Campo Belo 80g",
+    "preco": 3.69,
+    "estoque": 3,
+    "valorVenda": 5.29,
+    "lucro": 1.6
+  },
+  {
+    "codigo": "7897534800212",
+    "nome": "Azulim Limpador 500ml",
+    "preco": 2.35,
+    "estoque": 0,
+    "valorVenda": 3.35,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898656687774",
+    "nome": "Bala de Gelatina Batata Frita",
+    "preco": 2.4,
+    "estoque": 31,
+    "valorVenda": 3.5,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7896306605208",
+    "nome": "Bala Frutiguti Sortida",
+    "preco": 0.09,
+    "estoque": 80,
+    "valorVenda": 0.2,
+    "lucro": 0.11
+  },
+  {
+    "codigo": "7898656684674",
+    "nome": "Bala Líquida",
+    "preco": 2.5,
+    "estoque": 5,
+    "valorVenda": 4.0,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7896077079352",
+    "nome": "Bala Sortida Erlan",
+    "preco": 0.09,
+    "estoque": 84,
+    "valorVenda": 0.2,
+    "lucro": 0.11
+  },
+  {
+    "codigo": "7898591459511",
+    "nome": "Bala Tubes Fini 15g",
+    "preco": 1.05,
+    "estoque": 6,
+    "valorVenda": 2.5,
+    "lucro": 1.45
+  },
+  {
+    "codigo": "7896058591521",
+    "nome": "Bala Yogurte Frutas Vermelhas Dori",
+    "preco": 0.09,
+    "estoque": 54,
+    "valorVenda": 0.2,
+    "lucro": 0.11
+  },
+  {
+    "codigo": "7896058591507",
+    "nome": "Bala Yogurte Morango Dori",
+    "preco": 0.09,
+    "estoque": 103,
+    "valorVenda": 0.2,
+    "lucro": 0.11
+  },
+  {
+    "codigo": "7896952500315",
+    "nome": "Balde Jaguar",
+    "preco": 7.9,
+    "estoque": 1,
+    "valorVenda": 8.99,
+    "lucro": 1.09
+  },
+  {
+    "codigo": "7891008123975",
+    "nome": "Barra de Chocolate Ao Leite Garoto",
+    "preco": 5.49,
+    "estoque": 0,
+    "valorVenda": 6.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7891000369098",
+    "nome": "Barra de Chocolate ao Leite Nestlé",
+    "preco": 7.59,
+    "estoque": 1,
+    "valorVenda": 8.59,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7899970402852",
+    "nome": "Barra de Chocolate Branco Cookies 77g",
+    "preco": 4.79,
+    "estoque": 0,
+    "valorVenda": 6.99,
+    "lucro": 2.2
+  },
+  {
+    "codigo": "7891008124170",
+    "nome": "Barra de Chocolate Caju Garoto 80g",
+    "preco": 5.49,
+    "estoque": 1,
+    "valorVenda": 6.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7891000368626",
+    "nome": "Barra de Chocolate Galak Nestlé",
+    "preco": 7.59,
+    "estoque": 0,
+    "valorVenda": 8.59,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891330019373",
+    "nome": "Barra de Chocolate Neugebauer Amendoim",
+    "preco": 4.79,
+    "estoque": 1,
+    "valorVenda": 5.99,
+    "lucro": 1.2
+  },
+  {
+    "codigo": "7891330019328",
+    "nome": "Barra de Chocolate Neugebauer Ao Leite",
+    "preco": 4.49,
+    "estoque": 0,
+    "valorVenda": 5.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7622210528216",
+    "nome": "Barra de Chocolate Ouro Branco Lacta 98g",
+    "preco": 6.39,
+    "estoque": 0,
+    "valorVenda": 8.39,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7899970402876",
+    "nome": "Barra de Chocolate Ovomaltine Hershey's 77g",
+    "preco": 4.79,
+    "estoque": 0,
+    "valorVenda": 6.99,
+    "lucro": 2.2
+  },
+  {
+    "codigo": "7899970402838",
+    "nome": "Barra de Chocolate Preto Amargo Hershey's 82g",
+    "preco": 4.79,
+    "estoque": 0,
+    "valorVenda": 6.99,
+    "lucro": 2.2
+  },
+  {
+    "codigo": "7899970402814",
+    "nome": "Barra de Chocolate Preto ao Leite Hershey's",
+    "preco": 4.79,
+    "estoque": 0,
+    "valorVenda": 6.99,
+    "lucro": 2.2
+  },
+  {
+    "codigo": "7898693230674",
+    "nome": "Batalha Palha Tradicional Da Terrinha 100g",
+    "preco": 3.99,
+    "estoque": 0,
+    "valorVenda": 5.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896105800552",
+    "nome": "Batata de Carinha MC Cain",
+    "preco": 19.99,
+    "estoque": 0,
+    "valorVenda": 21.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896105801030",
+    "nome": "Batata Frita Fina Mc Cain 1,5kg",
+    "preco": 29.9,
+    "estoque": 0,
+    "valorVenda": 30.9,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891095031122",
+    "nome": "Batata Palha Extra Fina 100g",
+    "preco": 6.72,
+    "estoque": 1,
+    "valorVenda": 7.99,
+    "lucro": 1.27
+  },
+  {
+    "codigo": "7898133401602",
+    "nome": "Batata Palha Extra Fina Kari-Kari 100g",
+    "preco": 3.79,
+    "estoque": 1,
+    "valorVenda": 4.99,
+    "lucro": 1.2
+  },
+  {
+    "codigo": "7898460932732",
+    "nome": "Batata Palha Extra Fina Select 120g",
+    "preco": 5.59,
+    "estoque": 1,
+    "valorVenda": 6.99,
+    "lucro": 1.4
+  },
+  {
+    "codigo": "7898133400018",
+    "nome": "Batata Palha Kari-Kari 400g",
+    "preco": 10.49,
+    "estoque": 0,
+    "valorVenda": 12.49,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7898931140659",
+    "nome": "Batata Palha Tradicional Coneraria 400g",
+    "preco": 9.49,
+    "estoque": 0,
+    "valorVenda": 11.49,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7898911631085",
+    "nome": "Batata Palha Uau Chips 400g",
+    "preco": 11.25,
+    "estoque": 1,
+    "valorVenda": 13.25,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896004006239",
+    "nome": "Batatinha Creme e Cebola Pringles 109g",
+    "preco": 9.87,
+    "estoque": 4,
+    "valorVenda": 12.99,
+    "lucro": 3.12
+  },
+  {
+    "codigo": "7891515791179",
+    "nome": "Big Chicken Queijo Perdigão 1kg",
+    "preco": 27.5,
+    "estoque": 0,
+    "valorVenda": 31.5,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7891095604753",
+    "nome": "Bircarbonato de Sódio Kitano 80g",
+    "preco": 6.19,
+    "estoque": 3,
+    "valorVenda": 6.99,
+    "lucro": 0.8
+  },
+  {
+    "codigo": "7622210575999",
+    "nome": "Bis Branco 100,8g",
+    "preco": 5.33,
+    "estoque": 24,
+    "valorVenda": 7.5,
+    "lucro": 2.17
+  },
+  {
+    "codigo": "7896085087240",
+    "nome": "Biscoito Água e Sal Adria 170g",
+    "preco": 2.79,
+    "estoque": 0,
+    "valorVenda": 3.99,
+    "lucro": 1.2
+  },
+  {
+    "codigo": "7896213006242",
+    "nome": "Biscoito Água e Sal Tradicional Vitarela",
+    "preco": 5.49,
+    "estoque": 1,
+    "valorVenda": 6.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7896022204624",
+    "nome": "Biscoito Amanteigado Chocolate Renata",
+    "preco": 6.09,
+    "estoque": 0,
+    "valorVenda": 7.1,
+    "lucro": 1.01
+  },
+  {
+    "codigo": "7896022204648",
+    "nome": "Biscoito Amanteigado Renata",
+    "preco": 6.09,
+    "estoque": 0,
+    "valorVenda": 7.1,
+    "lucro": 1.01
+  },
+  {
+    "codigo": "7891962056500",
+    "nome": "Biscoito Bauduco Choco ao Leite",
+    "preco": 5.3,
+    "estoque": 2,
+    "valorVenda": 6.3,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891000376843",
+    "nome": "Biscoito Chocolate Bono Nestle",
+    "preco": 2.1,
+    "estoque": 36,
+    "valorVenda": 3.99,
+    "lucro": 1.89
+  },
+  {
+    "codigo": "7891000241356",
+    "nome": "Biscoito Chocolate Passatempo Nestle",
+    "preco": 2.18,
+    "estoque": 38,
+    "valorVenda": 3.99,
+    "lucro": 1.81
+  },
+  {
+    "codigo": "7622210592750",
+    "nome": "Biscoito Chocolate Trakinas",
+    "preco": 2.29,
+    "estoque": 3,
+    "valorVenda": 3.29,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7892840823191",
+    "nome": "Biscoito Churrasco Fofura 60g",
+    "preco": 1.89,
+    "estoque": 6,
+    "valorVenda": 2.99,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7622300990701",
+    "nome": "Biscoito Club Social 141g",
+    "preco": 4.69,
+    "estoque": 0,
+    "valorVenda": 5.99,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7622210661609",
+    "nome": "Biscoito Club Social Recheado Queijo,Tomate 106g",
+    "preco": 4.69,
+    "estoque": 0,
+    "valorVenda": 5.99,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7622210641151",
+    "nome": "Biscoito Clube Social Pizza",
+    "preco": 4.49,
+    "estoque": 2,
+    "valorVenda": 5.49,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891962054117",
+    "nome": "Biscoito Cookies Chocolate 100g",
+    "preco": 3.89,
+    "estoque": 0,
+    "valorVenda": 5.49,
+    "lucro": 1.6
+  },
+  {
+    "codigo": "7891962054124",
+    "nome": "Biscoito Cookies Maxi Chocolate 96g",
+    "preco": 3.89,
+    "estoque": 0,
+    "valorVenda": 4.89,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891962054810",
+    "nome": "Biscoito Cookies Tradicional Bauduco 60g",
+    "preco": 2.05,
+    "estoque": 1,
+    "valorVenda": 2.99,
+    "lucro": 0.94
+  },
+  {
+    "codigo": "7896085087257",
+    "nome": "Biscoito Cracker Adria 170g",
+    "preco": 2.79,
+    "estoque": 0,
+    "valorVenda": 3.99,
+    "lucro": 1.2
+  },
+  {
+    "codigo": "7891962075228",
+    "nome": "Biscoito Cream Cracker Bauduco 165g",
+    "preco": 2.9,
+    "estoque": 10,
+    "valorVenda": 3.99,
+    "lucro": 1.09
+  },
+  {
+    "codigo": "7896213006235",
+    "nome": "Biscoito Cream Cracker Vitarella 350g",
+    "preco": 5.19,
+    "estoque": 0,
+    "valorVenda": 7.19,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896213005771",
+    "nome": "Biscoito Cristal Delicitá Vitarella",
+    "preco": 6.99,
+    "estoque": 2,
+    "valorVenda": 7.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898416780387",
+    "nome": "Biscoito de Polvilho Bacon 80g Cassini",
+    "preco": 4.49,
+    "estoque": 0,
+    "valorVenda": 5.49,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898931140635",
+    "nome": "Biscoito de Povilho Ama Vita 100g",
+    "preco": 3.19,
+    "estoque": 2,
+    "valorVenda": 4.99,
+    "lucro": 1.8
+  },
+  {
+    "codigo": "7896003710151",
+    "nome": "Biscoito de Sal Vivale 300g",
+    "preco": 3.97,
+    "estoque": 0,
+    "valorVenda": 6.39,
+    "lucro": 2.42
+  },
+  {
+    "codigo": "7892840823207",
+    "nome": "Biscoito Fofura 60g Presunto",
+    "preco": 1.69,
+    "estoque": 12,
+    "valorVenda": 2.99,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7892840823160",
+    "nome": "Biscoito Fofura Cebola 120g",
+    "preco": 2.99,
+    "estoque": 3,
+    "valorVenda": 4.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7892840823184",
+    "nome": "Biscoito Fofura Churrasco 120g",
+    "preco": 2.99,
+    "estoque": 5,
+    "valorVenda": 4.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7892840823221",
+    "nome": "Biscoito Fofura Requeijão 60g",
+    "preco": 1.69,
+    "estoque": 6,
+    "valorVenda": 2.99,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7891962068039",
+    "nome": "Biscoito Leite Bauduco 335g",
+    "preco": 7.6,
+    "estoque": 0,
+    "valorVenda": 8.6,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891962032450",
+    "nome": "Biscoito Maisena Bauduco 170g",
+    "preco": 2.87,
+    "estoque": 7,
+    "valorVenda": 3.9,
+    "lucro": 1.03
+  },
+  {
+    "codigo": "7896071030144",
+    "nome": "Biscoito Maisena Mabel 300g",
+    "preco": 3.99,
+    "estoque": 1,
+    "valorVenda": 4.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896022205201",
+    "nome": "Biscoito Maisena Renata 360g",
+    "preco": 4.49,
+    "estoque": 4,
+    "valorVenda": 5.49,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896005223741",
+    "nome": "Biscoito Maisena Sol 350g",
+    "preco": 4.49,
+    "estoque": 0,
+    "valorVenda": 6.99,
+    "lucro": 2.5
+  },
+  {
+    "codigo": "7896213006396",
+    "nome": "Biscoito Maisena Tradicional Vitarella 350g",
+    "preco": 5.29,
+    "estoque": 0,
+    "valorVenda": 6.8,
+    "lucro": 1.51
+  },
+  {
+    "codigo": "7896058258530",
+    "nome": "Biscoito Maisena Triunfo 345g",
+    "preco": 5.09,
+    "estoque": 0,
+    "valorVenda": 6.1,
+    "lucro": 1.01
+  },
+  {
+    "codigo": "7896003710199",
+    "nome": "Biscoito Maizena Vivale 300g",
+    "preco": 4.39,
+    "estoque": 0,
+    "valorVenda": 6.39,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896022205218",
+    "nome": "Biscoito Maria Renata 360g",
+    "preco": 3.99,
+    "estoque": 0,
+    "valorVenda": 4.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7622210592781",
+    "nome": "Biscoito Morango Trakinas",
+    "preco": 2.29,
+    "estoque": 2,
+    "valorVenda": 3.59,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7898937481015",
+    "nome": "Biscoito Polvilho 80g",
+    "preco": 4.0,
+    "estoque": 1,
+    "valorVenda": 5.0,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7622210641632",
+    "nome": "Biscoito Presunto Club Social 141g",
+    "preco": 4.49,
+    "estoque": 2,
+    "valorVenda": 5.49,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896024720207",
+    "nome": "Biscoito Queijinho Assado Piraquê",
+    "preco": 4.39,
+    "estoque": 1,
+    "valorVenda": 5.99,
+    "lucro": 1.6
+  },
+  {
+    "codigo": "7891962036083",
+    "nome": "Biscoito Recheado Chocolate Visconti",
+    "preco": 1.8,
+    "estoque": 1,
+    "valorVenda": 2.8,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891962036090",
+    "nome": "Biscoito Recheado Morango Visconti",
+    "preco": 1.8,
+    "estoque": 7,
+    "valorVenda": 2.8,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898460933524",
+    "nome": "Biscoito Wafer Chocolate Select",
+    "preco": 2.89,
+    "estoque": 0,
+    "valorVenda": 3.99,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7898723631822",
+    "nome": "Bola Azul Sonic",
+    "preco": 13.9,
+    "estoque": 1,
+    "valorVenda": 20.0,
+    "lucro": 6.1
+  },
+  {
+    "codigo": "7896299609306",
+    "nome": "Bolinha Chocolate Bate Bola",
+    "preco": 0.27,
+    "estoque": 24,
+    "valorVenda": 0.5,
+    "lucro": 0.23
+  },
+  {
+    "codigo": "7898919501175",
+    "nome": "Bolo de Laranja Milla",
+    "preco": 1.33,
+    "estoque": 21,
+    "valorVenda": 2.0,
+    "lucro": 0.67
+  },
+  {
+    "codigo": "7891203059314",
+    "nome": "Bolo de Laranja Panco",
+    "preco": 9.99,
+    "estoque": 1,
+    "valorVenda": 11.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7898919501694",
+    "nome": "Bolo de Milho Verde Milla",
+    "preco": 1.59,
+    "estoque": 17,
+    "valorVenda": 2.0,
+    "lucro": 0.41
+  },
+  {
+    "codigo": "7891962076355",
+    "nome": "Bolo Laranja com Chocolate Bauduco 200g",
+    "preco": 8.51,
+    "estoque": 3,
+    "valorVenda": 10.0,
+    "lucro": 1.49
+  },
+  {
+    "codigo": "7896079800244",
+    "nome": "Bolsa Com Ovo Chocolate Montevégine 40g",
+    "preco": 6.89,
+    "estoque": 0,
+    "valorVenda": 7.99,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7894564874527",
+    "nome": "Boneco Stitch",
+    "preco": 12.9,
+    "estoque": 0,
+    "valorVenda": 20.0,
+    "lucro": 7.1
+  },
+  {
+    "codigo": "7895800002940",
+    "nome": "Bubbaloo Morango",
+    "preco": 0.22,
+    "estoque": 38,
+    "valorVenda": 0.5,
+    "lucro": 0.28
+  },
+  {
+    "codigo": "7891055523711",
+    "nome": "Bucha Vegetal Condor",
+    "preco": 7.9,
+    "estoque": 2,
+    "valorVenda": 9.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891055219201",
+    "nome": "Cabo de Vassoura Vermelho Condor",
+    "preco": 4.5,
+    "estoque": 1,
+    "valorVenda": 6.5,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7908077463502",
+    "nome": "Caderno Gabby Faroni 80 Folhas",
+    "preco": 11.9,
+    "estoque": 7,
+    "valorVenda": 14.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7908077449537",
+    "nome": "Caderno Mickey Faroni 80 Folhas",
+    "preco": 11.9,
+    "estoque": 8,
+    "valorVenda": 14.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7908077456122",
+    "nome": "Caderno Pequeno Azul Faroni 80 Folhas",
+    "preco": 5.5,
+    "estoque": 2,
+    "valorVenda": 7.5,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7908077435219",
+    "nome": "Caderno Sereia Foroni 10 Matérias",
+    "preco": 24.49,
+    "estoque": 6,
+    "valorVenda": 30.0,
+    "lucro": 5.51
+  },
+  {
+    "codigo": "7908077452490",
+    "nome": "Caderno Unicórnio  10 Matérias Foroni",
+    "preco": 24.49,
+    "estoque": 3,
+    "valorVenda": 30.0,
+    "lucro": 5.51
+  },
+  {
+    "codigo": "7896005801512",
+    "nome": "Café 3 Corações Extraforte 250g",
+    "preco": 18.69,
+    "estoque": 0,
+    "valorVenda": 19.99,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7896005801529",
+    "nome": "Café 3 Corações Extraforte 500g",
+    "preco": 28.99,
+    "estoque": 0,
+    "valorVenda": 32.99,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7896045102396",
+    "nome": "Café 3 Corações Extraforte a Vácuo 500g",
+    "preco": 32.88,
+    "estoque": 0,
+    "valorVenda": 34.99,
+    "lucro": 2.11
+  },
+  {
+    "codigo": "7896005800027",
+    "nome": "Café 3 Corações Tradicional 250g",
+    "preco": 17.99,
+    "estoque": 0,
+    "valorVenda": 19.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896005800010",
+    "nome": "Café 3 Corações Tradicional 500g",
+    "preco": 28.99,
+    "estoque": 1,
+    "valorVenda": 32.99,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7896045102440",
+    "nome": "Café 3 Corações Tradicional a Vácuo 500g",
+    "preco": 32.88,
+    "estoque": 0,
+    "valorVenda": 34.99,
+    "lucro": 2.11
+  },
+  {
+    "codigo": "7891018427643",
+    "nome": "Café Brasileiro Extraforte Avacuo 500g",
+    "preco": 29.9,
+    "estoque": 1,
+    "valorVenda": 32.99,
+    "lucro": 3.09
+  },
+  {
+    "codigo": "7897044600012",
+    "nome": "Café Brasileiro Pindense Trtadicional",
+    "preco": 19.29,
+    "estoque": 0,
+    "valorVenda": 21.29,
+    "lucro": 2.09
+  },
+  {
+    "codigo": "7891018001386",
+    "nome": "Café Brasileiro Tadicional 500g",
+    "preco": 26.9,
+    "estoque": 5,
+    "valorVenda": 29.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7891018427650",
+    "nome": "Café Brasileiro Tradicional Avacuo 500g",
+    "preco": 29.9,
+    "estoque": 1,
+    "valorVenda": 32.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7891018427599",
+    "nome": "Café Brasilheiro Extraforte 250g",
+    "preco": 16.49,
+    "estoque": 8,
+    "valorVenda": 17.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7891018001393",
+    "nome": "Café Extraforte Café Brasilheiro 500g",
+    "preco": 26.9,
+    "estoque": 4,
+    "valorVenda": 29.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7896089013399",
+    "nome": "Café Pilão ExtraForte 500g",
+    "preco": 33.9,
+    "estoque": 0,
+    "valorVenda": 35.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896089012019",
+    "nome": "Café Pilão Tradicional 500g",
+    "preco": 36.48,
+    "estoque": 0,
+    "valorVenda": 38.48,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896089011982",
+    "nome": "Café Pilão Tradicional Almofada 250g",
+    "preco": 23.9,
+    "estoque": 2,
+    "valorVenda": 25.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896089011357",
+    "nome": "Café Pilão Tradicional Avacuo 500g",
+    "preco": 35.5,
+    "estoque": 0,
+    "valorVenda": 38.5,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7896089013634",
+    "nome": "Café Pilão Tradicional C/Fecho 500g",
+    "preco": 39.9,
+    "estoque": 0,
+    "valorVenda": 41.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7897044600319",
+    "nome": "Café Pindense Extra Forte 250g",
+    "preco": 17.59,
+    "estoque": 0,
+    "valorVenda": 19.59,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7897044600029",
+    "nome": "Café Pindense Tradicional 500g",
+    "preco": 28.89,
+    "estoque": 3,
+    "valorVenda": 32.99,
+    "lucro": 4.11
+  },
+  {
+    "codigo": "7891018427582",
+    "nome": "Café Tradicional Café Brasilheiro 250g",
+    "preco": 14.74,
+    "estoque": 0,
+    "valorVenda": 16.99,
+    "lucro": 2.25
+  },
+  {
+    "codigo": "7891008116632",
+    "nome": "Caixa de Bombom Garoto",
+    "preco": 13.9,
+    "estoque": 8,
+    "valorVenda": 15.99,
+    "lucro": 2.09
+  },
+  {
+    "codigo": "7894904002450",
+    "nome": "Caixa de Carne de Hambruguer C/12",
+    "preco": 16.89,
+    "estoque": 0,
+    "valorVenda": 18.9,
+    "lucro": 2.01
+  },
+  {
+    "codigo": "7622210596413",
+    "nome": "Caixa de Chocolates Lacta 250,6g",
+    "preco": 11.69,
+    "estoque": 0,
+    "valorVenda": 15.69,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7891164165987",
+    "nome": "Calabresa Alegra 400g",
+    "preco": 12.9,
+    "estoque": 1,
+    "valorVenda": 15.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7894904009862",
+    "nome": "Calabresa Seara 400g",
+    "preco": 13.89,
+    "estoque": 0,
+    "valorVenda": 15.89,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891000249932",
+    "nome": "Caldo Maggi Bacon 57g",
+    "preco": 2.24,
+    "estoque": 6,
+    "valorVenda": 2.99,
+    "lucro": 0.75
+  },
+  {
+    "codigo": "7891000250150",
+    "nome": "Caldo Maggi Carne 57g",
+    "preco": 2.15,
+    "estoque": 2,
+    "valorVenda": 2.99,
+    "lucro": 0.84
+  },
+  {
+    "codigo": "7891000249871",
+    "nome": "Caldo Maggi Costela 57g",
+    "preco": 1.97,
+    "estoque": 0,
+    "valorVenda": 2.99,
+    "lucro": 1.02
+  },
+  {
+    "codigo": "7891000250174",
+    "nome": "Caldo Maggi Galinnha 57g",
+    "preco": 2.15,
+    "estoque": 3,
+    "valorVenda": 2.99,
+    "lucro": 0.84
+  },
+  {
+    "codigo": "7896256080049",
+    "nome": "Canela em Casca Kodilar 30g",
+    "preco": 4.79,
+    "estoque": 1,
+    "valorVenda": 5.79,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896046580797",
+    "nome": "Canela em Pó Da Terrinha 20g",
+    "preco": 2.99,
+    "estoque": 1,
+    "valorVenda": 3.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898416523335",
+    "nome": "Canela em Pó Kisabor 30g",
+    "preco": 4.19,
+    "estoque": 3,
+    "valorVenda": 5.19,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896064102513",
+    "nome": "Canjica Branca Campo Belo 500g",
+    "preco": 6.79,
+    "estoque": 3,
+    "valorVenda": 8.79,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891095911264",
+    "nome": "Canjica Cristal Yoki 400g",
+    "preco": 8.29,
+    "estoque": 0,
+    "valorVenda": 10.29,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896635502339",
+    "nome": "Canjiquinha Quirera 500g",
+    "preco": 3.55,
+    "estoque": 6,
+    "valorVenda": 4.55,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7897816210586",
+    "nome": "Canudo Bio Degradável TrikTrik",
+    "preco": 10.99,
+    "estoque": 2,
+    "valorVenda": 13.99,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7896668028462",
+    "nome": "Canudo Papel Golden Plast 100Uni",
+    "preco": 12.9,
+    "estoque": 2,
+    "valorVenda": 15.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7896005800157",
+    "nome": "Cappuccino 3 Corações",
+    "preco": 16.99,
+    "estoque": 1,
+    "valorVenda": 17.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898937082069",
+    "nome": "Carne Bovina Salgada Dianteiro 500g",
+    "preco": 21.9,
+    "estoque": 0,
+    "valorVenda": 23.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7898963745198",
+    "nome": "Carne de Hamburguer Churrasco Quality",
+    "preco": 0.88,
+    "estoque": 7,
+    "valorVenda": 1.75,
+    "lucro": 0.87
+  },
+  {
+    "codigo": "7894904500383",
+    "nome": "Carne de Hambúrguer Texas Seara",
+    "preco": 0.99,
+    "estoque": 1,
+    "valorVenda": 1.75,
+    "lucro": 0.76
+  },
+  {
+    "codigo": "7908274800391",
+    "nome": "Carrinhos Space",
+    "preco": 5.0,
+    "estoque": 4,
+    "valorVenda": 7.9,
+    "lucro": 2.9
+  },
+  {
+    "codigo": "7896097210407",
+    "nome": "Carvão Arco Iris 2,950kg",
+    "preco": 20.5,
+    "estoque": 0,
+    "valorVenda": 23.5,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7896097210704",
+    "nome": "Carvão Arco Iris 4kg",
+    "preco": 35.0,
+    "estoque": 0,
+    "valorVenda": 38.0,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7898903380113",
+    "nome": "Carvão Brasa de Ouro 2kg",
+    "preco": 7.6,
+    "estoque": 3,
+    "valorVenda": 10.0,
+    "lucro": 2.4
+  },
+  {
+    "codigo": "7898903380144",
+    "nome": "Carvão Brasa de Ouro 5kg",
+    "preco": 19.0,
+    "estoque": 1,
+    "valorVenda": 22.0,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7898497680408",
+    "nome": "Carvão Vegetal Select 2,5 Kg",
+    "preco": 22.9,
+    "estoque": 0,
+    "valorVenda": 25.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7891098001504",
+    "nome": "Chá Erva-doce Leão",
+    "preco": 2.99,
+    "estoque": 0,
+    "valorVenda": 3.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891098000040",
+    "nome": "Chá Leão Matte 40g",
+    "preco": 5.99,
+    "estoque": 0,
+    "valorVenda": 6.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898556014090",
+    "nome": "Champignon Pramesa 100g",
+    "preco": 5.24,
+    "estoque": 6,
+    "valorVenda": 6.29,
+    "lucro": 1.05
+  },
+  {
+    "codigo": "7892840816636",
+    "nome": "Cheetos Requeijão 75g",
+    "preco": 6.49,
+    "estoque": 0,
+    "valorVenda": 8.49,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7898656686821",
+    "nome": "Chiclé de Tubo",
+    "preco": 2.6,
+    "estoque": 25,
+    "valorVenda": 4.0,
+    "lucro": 1.4
+  },
+  {
+    "codigo": "7898656685855",
+    "nome": "Chiclet Fita",
+    "preco": 2.9,
+    "estoque": 29,
+    "valorVenda": 5.0,
+    "lucro": 2.1
+  },
+  {
+    "codigo": "7898656687255",
+    "nome": "Chiclet Sortido Regua",
+    "preco": 2.6,
+    "estoque": 5,
+    "valorVenda": 4.0,
+    "lucro": 1.4
+  },
+  {
+    "codigo": "7898656686197",
+    "nome": "Chiclete Frutas",
+    "preco": 1.45,
+    "estoque": 16,
+    "valorVenda": 2.5,
+    "lucro": 1.05
+  },
+  {
+    "codigo": "7891151036153",
+    "nome": "Chiclete Hortelã Croc",
+    "preco": 0.13,
+    "estoque": 15,
+    "valorVenda": 0.3,
+    "lucro": 0.17
+  },
+  {
+    "codigo": "7895144892931",
+    "nome": "Chiclete Mentos",
+    "preco": 1.95,
+    "estoque": 2,
+    "valorVenda": 3.0,
+    "lucro": 1.05
+  },
+  {
+    "codigo": "7891151036214",
+    "nome": "Chiclete Uva Croc",
+    "preco": 0.13,
+    "estoque": 21,
+    "valorVenda": 0.3,
+    "lucro": 0.17
+  },
+  {
+    "codigo": "7899970402821",
+    "nome": "Chocolate Preto Extra Cremoso Hershey's 82g",
+    "preco": 4.79,
+    "estoque": 3,
+    "valorVenda": 6.99,
+    "lucro": 2.2
+  },
+  {
+    "codigo": "7891150034341",
+    "nome": "Cif Cremoso 250ml",
+    "preco": 13.9,
+    "estoque": 0,
+    "valorVenda": 15.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891150062153",
+    "nome": "Cif Cremoso 450ml",
+    "preco": 14.2,
+    "estoque": 1,
+    "valorVenda": 16.2,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7894900701517",
+    "nome": "Coca Cola 0 Pet 2l",
+    "preco": 8.8,
+    "estoque": 13,
+    "valorVenda": 11.0,
+    "lucro": 2.2
+  },
+  {
+    "codigo": "7894900010398",
+    "nome": "Coca Cola Lata 220ml",
+    "preco": 2.49,
+    "estoque": 0,
+    "valorVenda": 3.5,
+    "lucro": 1.01
+  },
+  {
+    "codigo": "7894900011159",
+    "nome": "Coca Cola Lata 310ml",
+    "preco": 2.99,
+    "estoque": 1,
+    "valorVenda": 5.0,
+    "lucro": 2.01
+  },
+  {
+    "codigo": "7894900010015",
+    "nome": "Coca Cola Lata 350ml",
+    "preco": 2.9,
+    "estoque": 10,
+    "valorVenda": 5.5,
+    "lucro": 2.6
+  },
+  {
+    "codigo": "7894900700398",
+    "nome": "Coca Cola Lata Sem Açúcar 220ml",
+    "preco": 2.79,
+    "estoque": 0,
+    "valorVenda": 3.5,
+    "lucro": 0.71
+  },
+  {
+    "codigo": "7894900700015",
+    "nome": "Coca Cola Lata Zero 350ml",
+    "preco": 2.9,
+    "estoque": 10,
+    "valorVenda": 5.5,
+    "lucro": 2.6
+  },
+  {
+    "codigo": "78908901",
+    "nome": "Coca Cola Pet 200ml",
+    "preco": 1.69,
+    "estoque": 18,
+    "valorVenda": 2.5,
+    "lucro": 0.81
+  },
+  {
+    "codigo": "7894900027013",
+    "nome": "Coca Cola Pet 2l",
+    "preco": 8.6,
+    "estoque": 32,
+    "valorVenda": 11.0,
+    "lucro": 2.4
+  },
+  {
+    "codigo": "7894900011609",
+    "nome": "Coca Cola Pet 600ml",
+    "preco": 5.49,
+    "estoque": 11,
+    "valorVenda": 7.0,
+    "lucro": 1.51
+  },
+  {
+    "codigo": "7894900027020",
+    "nome": "Coca-cola 2,5L",
+    "preco": 11.39,
+    "estoque": 0,
+    "valorVenda": 16.0,
+    "lucro": 4.61
+  },
+  {
+    "codigo": "7898556012102",
+    "nome": "Coco Ralado 100g",
+    "preco": 2.99,
+    "estoque": 6,
+    "valorVenda": 3.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898904099298",
+    "nome": "Coco Ralado Coco e Cia 100g",
+    "preco": 3.49,
+    "estoque": 2,
+    "valorVenda": 4.49,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896004401058",
+    "nome": "Coco Ralado Mais Coco 50g",
+    "preco": 2.99,
+    "estoque": 3,
+    "valorVenda": 3.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896079800251",
+    "nome": "Coelinho Ovinho de Páscoa 40g",
+    "preco": 6.89,
+    "estoque": 2,
+    "valorVenda": 8.99,
+    "lucro": 2.1
+  },
+  {
+    "codigo": "7891200003341",
+    "nome": "Cola Bastão Pritt 10g",
+    "preco": 6.89,
+    "estoque": 1,
+    "valorVenda": 8.5,
+    "lucro": 1.61
+  },
+  {
+    "codigo": "7896020470427",
+    "nome": "Cola Super 1000 Three Bond",
+    "preco": 2.7,
+    "estoque": 2,
+    "valorVenda": 3.99,
+    "lucro": 1.29
+  },
+  {
+    "codigo": "7896668027267",
+    "nome": "Coler Descartavel Golden Plast 50Uni",
+    "preco": 9.9,
+    "estoque": 0,
+    "valorVenda": 12.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7891095911363",
+    "nome": "Colorífico Kitano 180g",
+    "preco": 4.49,
+    "estoque": 1,
+    "valorVenda": 5.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7891095154203",
+    "nome": "Colorífico kitano 20g",
+    "preco": 1.49,
+    "estoque": 0,
+    "valorVenda": 2.2,
+    "lucro": 0.71
+  },
+  {
+    "codigo": "7891095154104",
+    "nome": "Colorífico Kitano 80g",
+    "preco": 3.29,
+    "estoque": 0,
+    "valorVenda": 3.99,
+    "lucro": 0.7
+  },
+  {
+    "codigo": "7500435154277",
+    "nome": "Condicionador Bambu Pantene 250ml",
+    "preco": 23.9,
+    "estoque": 1,
+    "valorVenda": 27.9,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7891150055179",
+    "nome": "Condicionador Brilho Dove 400ml",
+    "preco": 29.0,
+    "estoque": 1,
+    "valorVenda": 33.0,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7500435209311",
+    "nome": "Condicionador Equilíbrio Pantene 250ml",
+    "preco": 23.9,
+    "estoque": 1,
+    "valorVenda": 27.9,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7896235353416",
+    "nome": "Condicionador Laranja Monange 325ml",
+    "preco": 10.65,
+    "estoque": 1,
+    "valorVenda": 13.65,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7501001165253",
+    "nome": "Condicionador Liso Extremo Pantene 400ml",
+    "preco": 27.9,
+    "estoque": 0,
+    "valorVenda": 31.9,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7891150017337",
+    "nome": "Condicionador Nutrição Dove 400ml",
+    "preco": 24.0,
+    "estoque": 1,
+    "valorVenda": 28.0,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7891150065666",
+    "nome": "Condicionador Pretos Luminosos Seda 425ml",
+    "preco": 16.09,
+    "estoque": 1,
+    "valorVenda": 19.1,
+    "lucro": 3.01
+  },
+  {
+    "codigo": "7891150095595",
+    "nome": "Condicionador Repair Dove 250ml",
+    "preco": 28.9,
+    "estoque": 2,
+    "valorVenda": 32.9,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7896235353447",
+    "nome": "Condicionador Rosa Monange 325ml",
+    "preco": 10.65,
+    "estoque": 1,
+    "valorVenda": 13.65,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7891150037250",
+    "nome": "Condicionador Seda Ceramidas 325ml",
+    "preco": 12.0,
+    "estoque": 2,
+    "valorVenda": 14.99,
+    "lucro": 2.99
+  },
+  {
+    "codigo": "7896235353454",
+    "nome": "Condicionador Verde Monange 325ml",
+    "preco": 10.65,
+    "estoque": 1,
+    "valorVenda": 13.65,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7891360200192",
+    "nome": "Conjunto Apontador Faber Castell 2Uni",
+    "preco": 3.99,
+    "estoque": 1,
+    "valorVenda": 5.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891360576020",
+    "nome": "Conjunto Lápis de Escrever Faber Castell 3Uni",
+    "preco": 5.99,
+    "estoque": 2,
+    "valorVenda": 7.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7898597031643",
+    "nome": "Copo Cristal Copo 330ml",
+    "preco": 7.6,
+    "estoque": 1,
+    "valorVenda": 9.6,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7898939720013",
+    "nome": "Copo de Café Descartável Cristal Copo 50ml",
+    "preco": 2.59,
+    "estoque": 1,
+    "valorVenda": 3.59,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898939720051",
+    "nome": "Copo Descartável Cristal Copo 180ml",
+    "preco": 4.3,
+    "estoque": 0,
+    "valorVenda": 6.3,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7898939720099",
+    "nome": "Copo Descartável Cristal Copo 300ml",
+    "preco": 8.99,
+    "estoque": 1,
+    "valorVenda": 10.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7898939720440",
+    "nome": "Copo Descartavel Cristal Copo 550ml Uni50",
+    "preco": 14.99,
+    "estoque": 3,
+    "valorVenda": 17.99,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7898497686103",
+    "nome": "Copo Descartável Select 180ml",
+    "preco": 6.55,
+    "estoque": 8,
+    "valorVenda": 7.55,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898497686110",
+    "nome": "Copo Descartável Select 200Ml",
+    "preco": 5.49,
+    "estoque": 1,
+    "valorVenda": 7.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7898505142096",
+    "nome": "Copo Descartável Térmico Total Plast 240ml",
+    "preco": 7.9,
+    "estoque": 0,
+    "valorVenda": 9.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7898497684154",
+    "nome": "Cotonete Select",
+    "preco": 5.2,
+    "estoque": 0,
+    "valorVenda": 6.2,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891010560737",
+    "nome": "Cotonetes J 75Uni",
+    "preco": 5.9,
+    "estoque": 1,
+    "valorVenda": 7.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7894904197729",
+    "nome": "Coxa de Frango Seara 1kg",
+    "preco": 11.6,
+    "estoque": 3,
+    "valorVenda": 15.9,
+    "lucro": 4.3
+  },
+  {
+    "codigo": "7898416523403",
+    "nome": "Cravo-da-Índia Kisabor 20g",
+    "preco": 7.29,
+    "estoque": 4,
+    "valorVenda": 8.5,
+    "lucro": 1.21
+  },
+  {
+    "codigo": "7897042005062",
+    "nome": "Creme  2 em 1 Babosa Skala 1000g",
+    "preco": 8.99,
+    "estoque": 1,
+    "valorVenda": 11.99,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7897042012312",
+    "nome": "Creme  2 em 1 Mais Cachos Skala 1000g",
+    "preco": 8.99,
+    "estoque": 0,
+    "valorVenda": 11.99,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7897042012725",
+    "nome": "Creme  2 em 1 Potão Desmaiado Skala 1000g",
+    "preco": 8.99,
+    "estoque": 1,
+    "valorVenda": 11.99,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7897042004904",
+    "nome": "Creme Ceramidas Skala 1000g",
+    "preco": 8.99,
+    "estoque": 0,
+    "valorVenda": 11.99,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7891095003822",
+    "nome": "Creme de Cebola Kitano 65g",
+    "preco": 9.49,
+    "estoque": 2,
+    "valorVenda": 11.49,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7898080640222",
+    "nome": "Creme de Leite Italac 200g",
+    "preco": 2.95,
+    "estoque": 8,
+    "valorVenda": 3.95,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891176113044",
+    "nome": "Creme De Pentear Kolene 300ml",
+    "preco": 10.9,
+    "estoque": 1,
+    "valorVenda": 13.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7891150099852",
+    "nome": "Creme de Penterar Rosa Glycol Seda 300ml",
+    "preco": 10.9,
+    "estoque": 1,
+    "valorVenda": 13.1,
+    "lucro": 1.93
+  },
+  {
+    "codigo": "7891528038827",
+    "nome": "Creme Dental Infaltil Tutti Frutti Tandy 50g",
+    "preco": 6.9,
+    "estoque": 2,
+    "valorVenda": 8.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891024134702",
+    "nome": "Creme Dental Colgate 90g",
+    "preco": 2.59,
+    "estoque": 0,
+    "valorVenda": 4.59,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891150049871",
+    "nome": "Creme Dental Menta Americana Closeup 70g",
+    "preco": 2.49,
+    "estoque": 6,
+    "valorVenda": 5.49,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7891150049895",
+    "nome": "Creme Dental Menta Closeup 70g",
+    "preco": 2.49,
+    "estoque": 7,
+    "valorVenda": 5.49,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7509546689692",
+    "nome": "Creme Dental Tripla Colgate 120g",
+    "preco": 3.98,
+    "estoque": 0,
+    "valorVenda": 5.98,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891024132005",
+    "nome": "Creme Dental Tripla Colgate 90g",
+    "preco": 4.3,
+    "estoque": 4,
+    "valorVenda": 6.3,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7509546690858",
+    "nome": "Creme Dental Tripla Sorriso 140g",
+    "preco": 3.9,
+    "estoque": 4,
+    "valorVenda": 6.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7897042006021",
+    "nome": "Creme Lama Negra Skala 1000g",
+    "preco": 8.99,
+    "estoque": 1,
+    "valorVenda": 11.99,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7891150085879",
+    "nome": "Cremogema Tradicional Maisena 380g",
+    "preco": 10.49,
+    "estoque": 1,
+    "valorVenda": 12.49,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7898681780815",
+    "nome": "Cumbuca Bom Apetite c/30",
+    "preco": 4.99,
+    "estoque": 2,
+    "valorVenda": 5.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891079013052",
+    "nome": "Cup Noodles Carne",
+    "preco": 4.3,
+    "estoque": 6,
+    "valorVenda": 6.3,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891025109891",
+    "nome": "Danoninho Danone 320g",
+    "preco": 10.59,
+    "estoque": 0,
+    "valorVenda": 13.59,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7898462402288",
+    "nome": "Desinfetante Algas Barbarex 500ml",
+    "preco": 2.36,
+    "estoque": 4,
+    "valorVenda": 3.49,
+    "lucro": 1.13
+  },
+  {
+    "codigo": "7898929201256",
+    "nome": "Desinfetante D,Visão Jasmin 2L",
+    "preco": 5.25,
+    "estoque": 1,
+    "valorVenda": 6.25,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898928601460",
+    "nome": "Desinfetante D,Visão Lavanda 2L",
+    "preco": 5.25,
+    "estoque": 1,
+    "valorVenda": 6.25,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898929201454",
+    "nome": "Desinfetante D,Visão Violex 2L",
+    "preco": 5.25,
+    "estoque": 1,
+    "valorVenda": 6.25,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896056402485",
+    "nome": "Desinfetante Floral Brisa do Mar Urca 2l",
+    "preco": 4.98,
+    "estoque": 0,
+    "valorVenda": 5.98,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896183300173",
+    "nome": "Desinfetante Floral Sanol 2l",
+    "preco": 5.39,
+    "estoque": 0,
+    "valorVenda": 7.39,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891242457058",
+    "nome": "Desinfetante Flores Uau Perfumes 500ml",
+    "preco": 3.76,
+    "estoque": 7,
+    "valorVenda": 4.76,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896056401549",
+    "nome": "Desinfetante Lavanda Urca 2l",
+    "preco": 4.98,
+    "estoque": 0,
+    "valorVenda": 5.98,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896056401532",
+    "nome": "Desinfetante Lavanda Urca 500ml",
+    "preco": 2.49,
+    "estoque": 1,
+    "valorVenda": 4.5,
+    "lucro": 2.01
+  },
+  {
+    "codigo": "7891242151673",
+    "nome": "Desinfetante Pinho Trop 500ml",
+    "preco": 3.39,
+    "estoque": 6,
+    "valorVenda": 4.39,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896056401525",
+    "nome": "Desinfetante Tradicional Urca 500ml",
+    "preco": 2.49,
+    "estoque": 1,
+    "valorVenda": 4.5,
+    "lucro": 2.01
+  },
+  {
+    "codigo": "7896527700379",
+    "nome": "Desinfetante Triex Flores da Primavera 2L",
+    "preco": 4.55,
+    "estoque": 1,
+    "valorVenda": 5.98,
+    "lucro": 1.43
+  },
+  {
+    "codigo": "7896056402478",
+    "nome": "Desinfetante Urca Eucalipto Pinho 2L",
+    "preco": 4.05,
+    "estoque": 0,
+    "valorVenda": 5.98,
+    "lucro": 1.93
+  },
+  {
+    "codigo": "4005900122186",
+    "nome": "Desodorante Aero Azul Nivea 150ml",
+    "preco": 9.9,
+    "estoque": 1,
+    "valorVenda": 13.9,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "4005900705143",
+    "nome": "Desodorante Aero Azul Nivea 200ml",
+    "preco": 11.9,
+    "estoque": 1,
+    "valorVenda": 15.9,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7791293035826",
+    "nome": "Desodorante Aero Azul Rexona 200ml",
+    "preco": 17.9,
+    "estoque": 3,
+    "valorVenda": 22.99,
+    "lucro": 5.09
+  },
+  {
+    "codigo": "7791293035802",
+    "nome": "Desodorante Aero Rosa Rexona 200ml",
+    "preco": 18.49,
+    "estoque": 0,
+    "valorVenda": 22.99,
+    "lucro": 4.5
+  },
+  {
+    "codigo": "7896235354482",
+    "nome": "Desodorante Aero Vermelhas Monange 200ml",
+    "preco": 12.9,
+    "estoque": 1,
+    "valorVenda": 15.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7896806790633",
+    "nome": "Desodorante Líquido Leite de Rosa 90ml",
+    "preco": 6.55,
+    "estoque": 0,
+    "valorVenda": 8.55,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "78924352",
+    "nome": "Desodorante Rolão Azulbb Rexona 50ml",
+    "preco": 9.49,
+    "estoque": 1,
+    "valorVenda": 12.49,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7896806790626",
+    "nome": "Desodorante Rolão Leite de Rosa 50ml",
+    "preco": 6.99,
+    "estoque": 0,
+    "valorVenda": 8.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "4005900398598",
+    "nome": "Desodorante Rolão Nivea 50ml",
+    "preco": 6.99,
+    "estoque": 1,
+    "valorVenda": 8.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896098902042",
+    "nome": "Detergente Capim e Limão Ypê 500ml",
+    "preco": 2.29,
+    "estoque": 0,
+    "valorVenda": 3.5,
+    "lucro": 1.21
+  },
+  {
+    "codigo": "7898462402943",
+    "nome": "Detergente Clear Barbarex 500ml",
+    "preco": 1.75,
+    "estoque": 3,
+    "valorVenda": 2.75,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896098900277",
+    "nome": "Detergente Clear Care Ypê 500ml",
+    "preco": 2.29,
+    "estoque": 2,
+    "valorVenda": 3.5,
+    "lucro": 1.21
+  },
+  {
+    "codigo": "7896098900239",
+    "nome": "Detergente Coco Ypê 500ml",
+    "preco": 2.29,
+    "estoque": 0,
+    "valorVenda": 3.5,
+    "lucro": 1.21
+  },
+  {
+    "codigo": "7896090300259",
+    "nome": "Detergente Conde Neutro 500ml",
+    "preco": 1.4,
+    "estoque": 0,
+    "valorVenda": 2.49,
+    "lucro": 1.09
+  },
+  {
+    "codigo": "7891022637007",
+    "nome": "Detergente Limão Limpol 500ml",
+    "preco": 2.05,
+    "estoque": 4,
+    "valorVenda": 2.99,
+    "lucro": 0.94
+  },
+  {
+    "codigo": "7897664130029",
+    "nome": "Detergente Limão Minuano 500ml",
+    "preco": 2.25,
+    "estoque": 2,
+    "valorVenda": 2.99,
+    "lucro": 0.74
+  },
+  {
+    "codigo": "7891022640007",
+    "nome": "Detergente Limpol Coco 500ml",
+    "preco": 1.89,
+    "estoque": 2,
+    "valorVenda": 2.99,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7891022100372",
+    "nome": "Detergente Limpol Cristal 500ml",
+    "preco": 1.89,
+    "estoque": 2,
+    "valorVenda": 2.99,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7891022639001",
+    "nome": "Detergente Maçã Limpol 500ml",
+    "preco": 1.85,
+    "estoque": 2,
+    "valorVenda": 2.99,
+    "lucro": 1.14
+  },
+  {
+    "codigo": "7897664130012",
+    "nome": "Detergente Maçã Minuano 500ml",
+    "preco": 2.25,
+    "estoque": 0,
+    "valorVenda": 3.5,
+    "lucro": 1.25
+  },
+  {
+    "codigo": "7897664130302",
+    "nome": "Detergente Minuano Coco 500ml",
+    "preco": 2.0,
+    "estoque": 1,
+    "valorVenda": 2.99,
+    "lucro": 0.99
+  },
+  {
+    "codigo": "7898462407269",
+    "nome": "Detergente Neutro 500ml",
+    "preco": 1.75,
+    "estoque": 9,
+    "valorVenda": 2.75,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891022638004",
+    "nome": "Detergente Neutro Limpol 500ml",
+    "preco": 2.25,
+    "estoque": 1,
+    "valorVenda": 2.99,
+    "lucro": 0.74
+  },
+  {
+    "codigo": "7896098900215",
+    "nome": "Detergente Ypê Maçã 500ml",
+    "preco": 2.3,
+    "estoque": 0,
+    "valorVenda": 2.99,
+    "lucro": 0.69
+  },
+  {
+    "codigo": "7898916237428",
+    "nome": "Disco Facial Cotondela 70 Unidades",
+    "preco": 6.2,
+    "estoque": 2,
+    "valorVenda": 8.2,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896098900628",
+    "nome": "Disinfetante Lavanda Ypê 500ml",
+    "preco": 3.99,
+    "estoque": 3,
+    "valorVenda": 4.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896098900604",
+    "nome": "Disinfetante Tradição Ypê 500ml",
+    "preco": 3.99,
+    "estoque": 1,
+    "valorVenda": 4.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7897347539699",
+    "nome": "Doce Abóbora Jabolac",
+    "preco": 1.44,
+    "estoque": 1,
+    "valorVenda": 2.0,
+    "lucro": 0.56
+  },
+  {
+    "codigo": "7898966974885",
+    "nome": "Doce de Leite Don Doce 300g",
+    "preco": 4.29,
+    "estoque": 0,
+    "valorVenda": 5.99,
+    "lucro": 1.7
+  },
+  {
+    "codigo": "7896275970857",
+    "nome": "Doce de Leite Frimesa 400g",
+    "preco": 11.75,
+    "estoque": 0,
+    "valorVenda": 13.75,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7898460934316",
+    "nome": "Doce de Leite Select 400g",
+    "preco": 8.99,
+    "estoque": 0,
+    "valorVenda": 9.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7892840822446",
+    "nome": "Doritos 120g",
+    "preco": 11.89,
+    "estoque": 6,
+    "valorVenda": 12.9,
+    "lucro": 1.01
+  },
+  {
+    "codigo": "7898930673486",
+    "nome": "Embalagem Alumínio Wyda 10Uni 500Ml",
+    "preco": 9.9,
+    "estoque": 3,
+    "valorVenda": 11.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891164110697",
+    "nome": "Empanado Aurora 275g",
+    "preco": 8.09,
+    "estoque": 0,
+    "valorVenda": 8.99,
+    "lucro": 0.9
+  },
+  {
+    "codigo": "7894904684359",
+    "nome": "Empanado de Carne de Frango",
+    "preco": 7.8,
+    "estoque": 0,
+    "valorVenda": 8.9,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7896064104159",
+    "nome": "Ervilha Campo Belo 500g",
+    "preco": 6.99,
+    "estoque": 1,
+    "valorVenda": 8.49,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7896102500493",
+    "nome": "Ervilha Quero em Lata",
+    "preco": 3.99,
+    "estoque": 3,
+    "valorVenda": 4.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891055656426",
+    "nome": "Escova Cabelo Bellê Condor",
+    "preco": 7.5,
+    "estoque": 1,
+    "valorVenda": 10.5,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7891024184608",
+    "nome": "Escova de Dente Classic",
+    "preco": 9.8,
+    "estoque": 2,
+    "valorVenda": 10.9,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7500435113823",
+    "nome": "Escova de Dente Oral B com 4",
+    "preco": 16.9,
+    "estoque": 2,
+    "valorVenda": 18.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891055111604",
+    "nome": "Escova de Roupa Condor",
+    "preco": 3.5,
+    "estoque": 0,
+    "valorVenda": 5.9,
+    "lucro": 2.4
+  },
+  {
+    "codigo": "7896314707512",
+    "nome": "Escova de Roupa Santa Maria",
+    "preco": 3.9,
+    "estoque": 0,
+    "valorVenda": 5.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891055324059",
+    "nome": "Escova Dental Infantil Condor",
+    "preco": 2.49,
+    "estoque": 23,
+    "valorVenda": 4.99,
+    "lucro": 2.5
+  },
+  {
+    "codigo": "7891055610602",
+    "nome": "Escova Sanitária Condor",
+    "preco": 13.9,
+    "estoque": 2,
+    "valorVenda": 15.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896090100101",
+    "nome": "Esponja Aço Assolan",
+    "preco": 1.69,
+    "estoque": 0,
+    "valorVenda": 3.69,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896090105007",
+    "nome": "Esponja Amarela Assolan",
+    "preco": 0.79,
+    "estoque": 33,
+    "valorVenda": 2.0,
+    "lucro": 1.21
+  },
+  {
+    "codigo": "7891022100938",
+    "nome": "Esponja Amarela Bom Bril",
+    "preco": 1.5,
+    "estoque": 1,
+    "valorVenda": 2.5,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891022101003",
+    "nome": "Esponja de Aço Bom Bril",
+    "preco": 2.65,
+    "estoque": 5,
+    "valorVenda": 3.5,
+    "lucro": 0.85
+  },
+  {
+    "codigo": "7896036000632",
+    "nome": "Extrato de Tomate Cebola e Alho Elefante 300g",
+    "preco": 6.39,
+    "estoque": 2,
+    "valorVenda": 7.39,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896036095041",
+    "nome": "Extrato de Tomate Elefante 130g",
+    "preco": 2.89,
+    "estoque": 0,
+    "valorVenda": 3.89,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896036000717",
+    "nome": "Extrato de Tomate Elefante 300g",
+    "preco": 6.39,
+    "estoque": 1,
+    "valorVenda": 7.39,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898460933722",
+    "nome": "Extrato de Tomate Select 300g",
+    "preco": 2.7,
+    "estoque": 1,
+    "valorVenda": 3.5,
+    "lucro": 0.8
+  },
+  {
+    "codigo": "7894900030013",
+    "nome": "Fanta Laranja Lata 350ml",
+    "preco": 2.9,
+    "estoque": 12,
+    "valorVenda": 5.0,
+    "lucro": 2.1
+  },
+  {
+    "codigo": "7894900031515",
+    "nome": "Fanta Laranja Pet 2l",
+    "preco": 7.5,
+    "estoque": 6,
+    "valorVenda": 10.0,
+    "lucro": 2.5
+  },
+  {
+    "codigo": "7894900050011",
+    "nome": "Fanta Uva Lata 350ml",
+    "preco": 3.39,
+    "estoque": 0,
+    "valorVenda": 5.0,
+    "lucro": 1.61
+  },
+  {
+    "codigo": "7896064104210",
+    "nome": "Farinha de Kibe Campo Belo 500g",
+    "preco": 6.49,
+    "estoque": 1,
+    "valorVenda": 7.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7896116900661",
+    "nome": "Farinha de Mandioca Grossa Kicaldo 1Kg",
+    "preco": 6.49,
+    "estoque": 3,
+    "valorVenda": 7.49,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896635500700",
+    "nome": "Farinha de Mandioca PQ 500g",
+    "preco": 3.49,
+    "estoque": 3,
+    "valorVenda": 4.49,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896635500762",
+    "nome": "Farinha de Mandioca Torrada PQ 500g",
+    "preco": 4.15,
+    "estoque": 3,
+    "valorVenda": 5.15,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891095200399",
+    "nome": "Farinha de Milho Amarela 500g",
+    "preco": 6.95,
+    "estoque": 9,
+    "valorVenda": 7.49,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896635500793",
+    "nome": "Farinha de Milho Amarela 500g PQ Alimentos",
+    "preco": 4.49,
+    "estoque": 0,
+    "valorVenda": 5.49,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898932426035",
+    "nome": "Farinha de Milho Cuscuz Maratá",
+    "preco": 2.49,
+    "estoque": 0,
+    "valorVenda": 3.49,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896362105223",
+    "nome": "Farinha de Milho Flocão Dalon",
+    "preco": 1.59,
+    "estoque": 4,
+    "valorVenda": 2.59,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896064102322",
+    "nome": "Farinha de Rosca Campo Belo 500g",
+    "preco": 6.49,
+    "estoque": 2,
+    "valorVenda": 8.49,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896635500854",
+    "nome": "Farinha De Rosca PQ Alimentos 500g",
+    "preco": 6.45,
+    "estoque": 1,
+    "valorVenda": 7.99,
+    "lucro": 1.54
+  },
+  {
+    "codigo": "7891095400423",
+    "nome": "Farinha de Rosca Yoki 500g",
+    "preco": 13.99,
+    "estoque": 1,
+    "valorVenda": 15.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896005232705",
+    "nome": "Farinha de Trigo com Fermento DonaBenta 1Kg",
+    "preco": 5.99,
+    "estoque": 2,
+    "valorVenda": 7.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896005202074",
+    "nome": "Farinha de Trigo Tradicional DonaBenta 1Kg",
+    "preco": 5.19,
+    "estoque": 0,
+    "valorVenda": 6.2,
+    "lucro": 1.01
+  },
+  {
+    "codigo": "7896425400272",
+    "nome": "Farinha de Trigo Tradicional Paloma 1kg",
+    "preco": 2.69,
+    "estoque": 0,
+    "valorVenda": 4.69,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7898497685458",
+    "nome": "Farinha de Trigo Tradicional Select",
+    "preco": 3.09,
+    "estoque": 2,
+    "valorVenda": 3.99,
+    "lucro": 0.9
+  },
+  {
+    "codigo": "7891000099032",
+    "nome": "Farinha La'ctea Nestle 210g",
+    "preco": 8.84,
+    "estoque": 3,
+    "valorVenda": 10.69,
+    "lucro": 1.85
+  },
+  {
+    "codigo": "7891000358764",
+    "nome": "Farinha La'ctea Nestle 360g",
+    "preco": 16.9,
+    "estoque": 1,
+    "valorVenda": 18.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7898949491071",
+    "nome": "Farinha Mandioca Fina Glúten Free 500g",
+    "preco": 2.39,
+    "estoque": 3,
+    "valorVenda": 3.5,
+    "lucro": 1.11
+  },
+  {
+    "codigo": "7896039431013",
+    "nome": "Farinha Mandioca Fina Primeira Linha 1kg",
+    "preco": 5.79,
+    "estoque": 2,
+    "valorVenda": 7.8,
+    "lucro": 2.01
+  },
+  {
+    "codigo": "7898949491088",
+    "nome": "Farinha Mandioca Grossa Glúten Free 500g",
+    "preco": 3.59,
+    "estoque": 0,
+    "valorVenda": 5.8,
+    "lucro": 2.21
+  },
+  {
+    "codigo": "7891095911486",
+    "nome": "Farofa de Mandioca Tradicional Yoki 400g",
+    "preco": 6.69,
+    "estoque": 2,
+    "valorVenda": 7.49,
+    "lucro": 0.8
+  },
+  {
+    "codigo": "7896064100168",
+    "nome": "Feijão Branco Campo Belo 500g",
+    "preco": 10.19,
+    "estoque": 1,
+    "valorVenda": 13.19,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7896116900807",
+    "nome": "Feijão Branco Kicaldo 1kg",
+    "preco": 14.59,
+    "estoque": 2,
+    "valorVenda": 16.59,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896116900128",
+    "nome": "Feijão Carioca da Casa 1Kg",
+    "preco": 4.59,
+    "estoque": 9,
+    "valorVenda": 6.59,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896116900821",
+    "nome": "Feijão Fradinho Kicaldo 1kg",
+    "preco": 8.5,
+    "estoque": 1,
+    "valorVenda": 10.5,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896584300109",
+    "nome": "Feijão Preto Fantástico 1kg",
+    "preco": 5.49,
+    "estoque": 6,
+    "valorVenda": 6.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7898497680361",
+    "nome": "Feijão Preto Select 1Kg",
+    "preco": 4.49,
+    "estoque": 1,
+    "valorVenda": 5.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7896116900845",
+    "nome": "Feijão Vermelho Kicaldo 1kg",
+    "preco": 14.59,
+    "estoque": 1,
+    "valorVenda": 16.59,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7898409957970",
+    "nome": "Fermento Biológico Fleischmann",
+    "preco": 0.99,
+    "estoque": 9,
+    "valorVenda": 1.5,
+    "lucro": 0.51
+  },
+  {
+    "codigo": "7896005271964",
+    "nome": "Fermento Biológico Seco 10g",
+    "preco": 0.99,
+    "estoque": 3,
+    "valorVenda": 1.5,
+    "lucro": 0.51
+  },
+  {
+    "codigo": "7896005279489",
+    "nome": "Fermento em Pó Dona Benta 100g",
+    "preco": 3.39,
+    "estoque": 4,
+    "valorVenda": 4.49,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7891048040003",
+    "nome": "Fermento em pó Dr.Oetker",
+    "preco": 4.09,
+    "estoque": 0,
+    "valorVenda": 4.99,
+    "lucro": 0.9
+  },
+  {
+    "codigo": "7891515531331",
+    "nome": "Fígado Perdigão 1kg",
+    "preco": 4.5,
+    "estoque": 0,
+    "valorVenda": 5.99,
+    "lucro": 1.49
+  },
+  {
+    "codigo": "7891527071672",
+    "nome": "Filé de Coxa Sobre Coxa Empanado 700g",
+    "preco": 23.9,
+    "estoque": 1,
+    "valorVenda": 28.9,
+    "lucro": 5.0
+  },
+  {
+    "codigo": "7891164016715",
+    "nome": "Filé de Coxas e Sobrecoxa 1Kg",
+    "preco": 16.1,
+    "estoque": 1,
+    "valorVenda": 18.9,
+    "lucro": 2.8
+  },
+  {
+    "codigo": "7891515430115",
+    "nome": "Filé de Peito Perdigão 800g",
+    "preco": 18.9,
+    "estoque": 2,
+    "valorVenda": 22.9,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7894904792306",
+    "nome": "Filé de Peito Seara 1kg",
+    "preco": 20.9,
+    "estoque": 0,
+    "valorVenda": 24.9,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7896082506782",
+    "nome": "Filé de Peixe Polaca Costa Sul 500g",
+    "preco": 16.9,
+    "estoque": 0,
+    "valorVenda": 20.9,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7891527062991",
+    "nome": "Filé de Tilápia Copacol 800g",
+    "preco": 37.5,
+    "estoque": 1,
+    "valorVenda": 41.5,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7891527000795",
+    "nome": "Filezinho Copacol 1kg",
+    "preco": 19.75,
+    "estoque": 0,
+    "valorVenda": 23.75,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7891515430122",
+    "nome": "Filezinho Sassami Perdigão 800g",
+    "preco": 16.6,
+    "estoque": 3,
+    "valorVenda": 19.9,
+    "lucro": 3.3
+  },
+  {
+    "codigo": "7891021002127",
+    "nome": "Filtro de Papel Brigitta 30un",
+    "preco": 10.2,
+    "estoque": 0,
+    "valorVenda": 11.9,
+    "lucro": 1.7
+  },
+  {
+    "codigo": "7891021001946",
+    "nome": "Filtro de Papel Melitta 103",
+    "preco": 3.7,
+    "estoque": 1,
+    "valorVenda": 12.49,
+    "lucro": 8.79
+  },
+  {
+    "codigo": "7891021001885",
+    "nome": "Filtro de Papel Melitta 30un",
+    "preco": 11.1,
+    "estoque": 2,
+    "valorVenda": 12.49,
+    "lucro": 1.39
+  },
+  {
+    "codigo": "7898497682372",
+    "nome": "Filtro de Papel Select",
+    "preco": 2.9,
+    "estoque": 0,
+    "valorVenda": 3.99,
+    "lucro": 1.09
+  },
+  {
+    "codigo": "7898990702294",
+    "nome": "Flanela Laranja",
+    "preco": 1.5,
+    "estoque": 0,
+    "valorVenda": 3.0,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7898460934231",
+    "nome": "Flocão de Milho Select 500g",
+    "preco": 1.9,
+    "estoque": 2,
+    "valorVenda": 2.9,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898416521270",
+    "nome": "Flocão Kisabor 500g",
+    "preco": 2.59,
+    "estoque": 3,
+    "valorVenda": 3.59,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898930672434",
+    "nome": "Folha Alumínio Wyda 4m",
+    "preco": 4.5,
+    "estoque": 3,
+    "valorVenda": 5.5,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891173024978",
+    "nome": "Folha Chamex A4 C/300 Folhas",
+    "preco": 20.0,
+    "estoque": 1,
+    "valorVenda": 23.0,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7896300500011",
+    "nome": "Folha de Alumínio Pratsy 7,5m x 30cm",
+    "preco": 3.9,
+    "estoque": 0,
+    "valorVenda": 5.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896080900148",
+    "nome": "Fósforo Paraná",
+    "preco": 0.36,
+    "estoque": 2,
+    "valorVenda": 1.5,
+    "lucro": 1.14
+  },
+  {
+    "codigo": "7896007912124",
+    "nome": "Fósforo Pinheiro Fiat Lux",
+    "preco": 0.42,
+    "estoque": 2,
+    "valorVenda": 1.5,
+    "lucro": 1.08
+  },
+  {
+    "codigo": "7896061995903",
+    "nome": "Fralda Babysec M 38Uni",
+    "preco": 39.9,
+    "estoque": 1,
+    "valorVenda": 42.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7891522050375",
+    "nome": "Fralda Capricho G",
+    "preco": 39.9,
+    "estoque": 1,
+    "valorVenda": 45.0,
+    "lucro": 5.1
+  },
+  {
+    "codigo": "7891800807943",
+    "nome": "Fralda Piqui Tucho G 30Uni",
+    "preco": 22.9,
+    "estoque": 0,
+    "valorVenda": 25.9,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891800807936",
+    "nome": "Fralda Piqui Tucho M 34Uni",
+    "preco": 22.9,
+    "estoque": 1,
+    "valorVenda": 25.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7891800807950",
+    "nome": "Fralda Piqui Tucho Xg 24Uni",
+    "preco": 22.9,
+    "estoque": 0,
+    "valorVenda": 25.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7896419701637",
+    "nome": "Frango a Passarinho",
+    "preco": 10.5,
+    "estoque": 0,
+    "valorVenda": 13.9,
+    "lucro": 3.4
+  },
+  {
+    "codigo": "7891164163709",
+    "nome": "Frango a Passarinho 1Kg",
+    "preco": 13.4,
+    "estoque": 0,
+    "valorVenda": 16.9,
+    "lucro": 3.5
+  },
+  {
+    "codigo": "7893000081581",
+    "nome": "Frango Fácil Coxas Temperadas 800g",
+    "preco": 15.9,
+    "estoque": 2,
+    "valorVenda": 17.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7894904197699",
+    "nome": "Frango Passarinho Seara 1kg",
+    "preco": 12.9,
+    "estoque": 0,
+    "valorVenda": 16.9,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7894904985999",
+    "nome": "Frango sem Miúdos Seara",
+    "preco": 32.27,
+    "estoque": 0,
+    "valorVenda": 35.99,
+    "lucro": 3.72
+  },
+  {
+    "codigo": "7896635501097",
+    "nome": "Fubá Mimoso PQ 500g",
+    "preco": 2.05,
+    "estoque": 3,
+    "valorVenda": 3.49,
+    "lucro": 1.44
+  },
+  {
+    "codigo": "7891095200467",
+    "nome": "Fubá Mimoso Yoki 1Kg",
+    "preco": 5.79,
+    "estoque": 3,
+    "valorVenda": 6.79,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891095200450",
+    "nome": "Fubá Mimoso Yoki 500g",
+    "preco": 3.49,
+    "estoque": 0,
+    "valorVenda": 4.49,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898354200077",
+    "nome": "Galão de Àgua 20L",
+    "preco": 7.0,
+    "estoque": 6,
+    "valorVenda": 14.0,
+    "lucro": 7.0
+  },
+  {
+    "codigo": "7896343050344",
+    "nome": "Garfo Descartavel Pequeno Prafesta 50Uni",
+    "preco": 6.69,
+    "estoque": 2,
+    "valorVenda": 8.7,
+    "lucro": 2.01
+  },
+  {
+    "codigo": "7896343058777",
+    "nome": "Garfo Descartavel Prafesta 50Uni",
+    "preco": 15.99,
+    "estoque": 2,
+    "valorVenda": 17.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896103474298",
+    "nome": "Garrafinha Stitch",
+    "preco": 4.5,
+    "estoque": 3,
+    "valorVenda": 6.5,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7892840819354",
+    "nome": "Gatorade Morango e Melancia 500ml",
+    "preco": 3.89,
+    "estoque": 0,
+    "valorVenda": 6.0,
+    "lucro": 2.11
+  },
+  {
+    "codigo": "7898279790394",
+    "nome": "Gelatina Bananas Fini",
+    "preco": 6.69,
+    "estoque": 1,
+    "valorVenda": 7.5,
+    "lucro": 0.81
+  },
+  {
+    "codigo": "7898279790400",
+    "nome": "Gelatina Beijinho Fini 90g",
+    "preco": 6.69,
+    "estoque": 0,
+    "valorVenda": 7.5,
+    "lucro": 0.81
+  },
+  {
+    "codigo": "7891048050620",
+    "nome": "Gelatina Cereja Dr.Oetker 20g",
+    "preco": 1.49,
+    "estoque": 2,
+    "valorVenda": 2.5,
+    "lucro": 1.01
+  },
+  {
+    "codigo": "7898591450600",
+    "nome": "Gelatina Dentaduras Fini 15g",
+    "preco": 1.35,
+    "estoque": 5,
+    "valorVenda": 2.0,
+    "lucro": 0.65
+  },
+  {
+    "codigo": "7898279790417",
+    "nome": "Gelatina Dentaduras Fini 90g",
+    "preco": 6.69,
+    "estoque": 1,
+    "valorVenda": 7.5,
+    "lucro": 0.81
+  },
+  {
+    "codigo": "7896327516163",
+    "nome": "Gelatina Framboesa Apti 20g",
+    "preco": 1.19,
+    "estoque": 1,
+    "valorVenda": 2.0,
+    "lucro": 0.81
+  },
+  {
+    "codigo": "7896327516125",
+    "nome": "Gelatina Uva Apti 20g",
+    "preco": 1.19,
+    "estoque": 3,
+    "valorVenda": 2.0,
+    "lucro": 0.81
+  },
+  {
+    "codigo": "7898045700336",
+    "nome": "Goiabada Val 300g",
+    "preco": 3.09,
+    "estoque": 2,
+    "valorVenda": 4.99,
+    "lucro": 1.29
+  },
+  {
+    "codigo": "7896058507423",
+    "nome": "Gomets Creme e Frutas Dori",
+    "preco": 0.54,
+    "estoque": 6,
+    "valorVenda": 1.5,
+    "lucro": 0.96
+  },
+  {
+    "codigo": "7896058506105",
+    "nome": "Gomets Frutas Sortidas Dori",
+    "preco": 1.0,
+    "estoque": 13,
+    "valorVenda": 1.5,
+    "lucro": 0.5
+  },
+  {
+    "codigo": "7891095911295",
+    "nome": "Grã de Bico Yoki 400g",
+    "preco": 12.29,
+    "estoque": 2,
+    "valorVenda": 15.3,
+    "lucro": 3.01
+  },
+  {
+    "codigo": "7896497200374",
+    "nome": "Granulado Chocolate Macio Dona Jura 130g",
+    "preco": 3.49,
+    "estoque": 2,
+    "valorVenda": 4.49,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891991008655",
+    "nome": "Guaraná Antarctica 2,5L",
+    "preco": 8.49,
+    "estoque": 0,
+    "valorVenda": 13.0,
+    "lucro": 4.51
+  },
+  {
+    "codigo": "7891991001342",
+    "nome": "Guaraná Antártica 2L",
+    "preco": 7.5,
+    "estoque": 14,
+    "valorVenda": 10.0,
+    "lucro": 2.5
+  },
+  {
+    "codigo": "7891991000826",
+    "nome": "Guaraná Antártica Lata 350ml",
+    "preco": 2.9,
+    "estoque": 12,
+    "valorVenda": 5.0,
+    "lucro": 2.1
+  },
+  {
+    "codigo": "7896278144828",
+    "nome": "Guardanapo Pratic Casa c/50",
+    "preco": 1.99,
+    "estoque": 2,
+    "valorVenda": 2.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896110083353",
+    "nome": "Guardanapo Santepel 50Uni 33cm x 30cm",
+    "preco": 3.99,
+    "estoque": 1,
+    "valorVenda": 5.5,
+    "lucro": 1.51
+  },
+  {
+    "codigo": "7898460932688",
+    "nome": "Guardanapo Select 22cm x 20cm",
+    "preco": 1.85,
+    "estoque": 5,
+    "valorVenda": 2.99,
+    "lucro": 1.14
+  },
+  {
+    "codigo": "7898460932695",
+    "nome": "Guardanapo Select 30cm x 30cm",
+    "preco": 4.5,
+    "estoque": 1,
+    "valorVenda": 5.99,
+    "lucro": 1.49
+  },
+  {
+    "codigo": "7896110081250",
+    "nome": "Guardanapo Snob 24cm x 22cm",
+    "preco": 2.4,
+    "estoque": 0,
+    "valorVenda": 3.5,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7896110081359",
+    "nome": "Guardanapo Snob 50Uni 33cm x 30cm",
+    "preco": 4.3,
+    "estoque": 0,
+    "valorVenda": 6.3,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896112320289",
+    "nome": "Iogurte Morango Comevap",
+    "preco": 6.95,
+    "estoque": 2,
+    "valorVenda": 7.95,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7891025121923",
+    "nome": "Iogurte Morango Danone 1,25kg",
+    "preco": 4.93,
+    "estoque": 3,
+    "valorVenda": 14.99,
+    "lucro": 10.06
+  },
+  {
+    "codigo": "7891025101376",
+    "nome": "Iogurte Morango Danone 170g",
+    "preco": 3.29,
+    "estoque": 0,
+    "valorVenda": 4.49,
+    "lucro": 1.2
+  },
+  {
+    "codigo": "7896862002572",
+    "nome": "Iogurte Morango Frutap 1,25kg",
+    "preco": 10.49,
+    "estoque": 0,
+    "valorVenda": 13.49,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7899970402456",
+    "nome": "Ioiô Mix Duo",
+    "preco": 3.31,
+    "estoque": 0,
+    "valorVenda": 4.49,
+    "lucro": 1.18
+  },
+  {
+    "codigo": "7890305941107",
+    "nome": "Kanudinhos",
+    "preco": 1.5,
+    "estoque": 42,
+    "valorVenda": 2.0,
+    "lucro": 0.5
+  },
+  {
+    "codigo": "7896102503418",
+    "nome": "Ketchup Heinz 397g",
+    "preco": 15.49,
+    "estoque": 0,
+    "valorVenda": 17.49,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891150027848",
+    "nome": "Ketchup Hellmann's 380g",
+    "preco": 9.95,
+    "estoque": 0,
+    "valorVenda": 12.9,
+    "lucro": 1.14
+  },
+  {
+    "codigo": "7898460933715",
+    "nome": "Ketchup Select 400g",
+    "preco": 8.9,
+    "estoque": 0,
+    "valorVenda": 10.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896056100428",
+    "nome": "Ketchup Tradicional Arrifana 400g",
+    "preco": 7.19,
+    "estoque": 0,
+    "valorVenda": 9.19,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896102502756",
+    "nome": "Ketchup Tradicional Quero 400g",
+    "preco": 6.99,
+    "estoque": 0,
+    "valorVenda": 7.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7899706197687",
+    "nome": "Kit Cachos Elseve",
+    "preco": 23.0,
+    "estoque": 1,
+    "valorVenda": 26.0,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7891150099982",
+    "nome": "Kit Glycol Rosa Seda",
+    "preco": 18.99,
+    "estoque": 0,
+    "valorVenda": 21.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898251770369",
+    "nome": "Kit Mix Feijoada 800g",
+    "preco": 16.56,
+    "estoque": 4,
+    "valorVenda": 19.9,
+    "lucro": 3.34
+  },
+  {
+    "codigo": "7500435169363",
+    "nome": "Kit Pantene Liso",
+    "preco": 24.0,
+    "estoque": 0,
+    "valorVenda": 28.0,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7500435233644",
+    "nome": "Kit Pantene Queratina Shampoo e Cond",
+    "preco": 23.9,
+    "estoque": 1,
+    "valorVenda": 28.9,
+    "lucro": 5.0
+  },
+  {
+    "codigo": "7898597033302",
+    "nome": "Kit Pote Cristal Copo 250ML 25uni",
+    "preco": 11.59,
+    "estoque": 1,
+    "valorVenda": 14.59,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7898597033319",
+    "nome": "Kit Pote Cristal Copo 500Ml 25Uni",
+    "preco": 18.9,
+    "estoque": 1,
+    "valorVenda": 21.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7899706188302",
+    "nome": "Kit Roxo Elseve",
+    "preco": 29.9,
+    "estoque": 0,
+    "valorVenda": 33.9,
+    "lucro": 4.0
+  },
+  {
+    "codigo": "7891150097353",
+    "nome": "Kit Seda Cachos",
+    "preco": 14.9,
+    "estoque": 1,
+    "valorVenda": 17.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7908615017211",
+    "nome": "Kit Shampoo e Condicionador Elseve",
+    "preco": 23.0,
+    "estoque": 0,
+    "valorVenda": 26.0,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7896000722577",
+    "nome": "Kit Shampoo e Condicionador Gold Nutrição",
+    "preco": 13.0,
+    "estoque": 0,
+    "valorVenda": 15.0,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891150097377",
+    "nome": "Kit Shampoo e Condicionador Seda Ceramidas",
+    "preco": 14.9,
+    "estoque": 1,
+    "valorVenda": 17.9,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7896007941100",
+    "nome": "Lampada Branca Fiat Lux 4,8w",
+    "preco": 4.99,
+    "estoque": 0,
+    "valorVenda": 6.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896007941209",
+    "nome": "Lampada Fiat Lux 7w",
+    "preco": 25.95,
+    "estoque": 9,
+    "valorVenda": 28.0,
+    "lucro": 2.05
+  },
+  {
+    "codigo": "7891360478959",
+    "nome": "Lápis de Cor Coramor 12Uni",
+    "preco": 6.9,
+    "estoque": 3,
+    "valorVenda": 8.99,
+    "lucro": 2.09
+  },
+  {
+    "codigo": "7891360656234",
+    "nome": "Lápis de cor Faber Castell 24+3",
+    "preco": 39.8,
+    "estoque": 0,
+    "valorVenda": 42.8,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "070330422315",
+    "nome": "Lápis de Escrever Bic 3Uni",
+    "preco": 3.89,
+    "estoque": 2,
+    "valorVenda": 5.89,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "3270220000167",
+    "nome": "Lápis de Escrever Bic 4Uni",
+    "preco": 4.9,
+    "estoque": 1,
+    "valorVenda": 6.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891360489016",
+    "nome": "Lápis de Escrever Faber Castell 4Uni",
+    "preco": 4.99,
+    "estoque": 2,
+    "valorVenda": 6.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7894904082728",
+    "nome": "Lasanha 4 Queijos Seara",
+    "preco": 13.9,
+    "estoque": 1,
+    "valorVenda": 15.49,
+    "lucro": 1.59
+  },
+  {
+    "codigo": "7894904082704",
+    "nome": "Lasanha à Bolonhesa Seara",
+    "preco": 12.79,
+    "estoque": 0,
+    "valorVenda": 14.79,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7894904072439",
+    "nome": "Lasanha Congelada Presunto e Queijo Seara",
+    "preco": 13.9,
+    "estoque": 0,
+    "valorVenda": 15.49,
+    "lucro": 1.59
+  },
+  {
+    "codigo": "7898902299058",
+    "nome": "Lata de MilhoStella Doro 280g",
+    "preco": 2.69,
+    "estoque": 3,
+    "valorVenda": 3.99,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7896292340541",
+    "nome": "Lata Ervilha Predilecta 280g",
+    "preco": 2.85,
+    "estoque": 6,
+    "valorVenda": 4.09,
+    "lucro": 1.24
+  },
+  {
+    "codigo": "7891000393284",
+    "nome": "Lata Leite Ninho Nestle 380g",
+    "preco": 21.5,
+    "estoque": 3,
+    "valorVenda": 23.9,
+    "lucro": 2.4
+  },
+  {
+    "codigo": "7896292340503",
+    "nome": "Lata Milho Predilecta 280g",
+    "preco": 2.95,
+    "estoque": 2,
+    "valorVenda": 4.05,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7891242810839",
+    "nome": "Lava Roupas Refil UAU 800Ml",
+    "preco": 7.49,
+    "estoque": 3,
+    "valorVenda": 8.49,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898215152002",
+    "nome": "Leite Condensado Piracanjuba 395g",
+    "preco": 6.19,
+    "estoque": 0,
+    "valorVenda": 7.5,
+    "lucro": 1.31
+  },
+  {
+    "codigo": "7898080640413",
+    "nome": "Leite Condensado Semidesnatado Italac",
+    "preco": 5.85,
+    "estoque": 0,
+    "valorVenda": 6.99,
+    "lucro": 1.14
+  },
+  {
+    "codigo": "7898215151708",
+    "nome": "Leite de Caixa Piracanjuba 1L",
+    "preco": 5.49,
+    "estoque": 0,
+    "valorVenda": 7.49,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896028014494",
+    "nome": "Leite de Coco Menina 200ml",
+    "preco": 3.99,
+    "estoque": 3,
+    "valorVenda": 4.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898460934361",
+    "nome": "Leite de coco Select 200ml",
+    "preco": 2.89,
+    "estoque": 3,
+    "valorVenda": 3.99,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7896112310037",
+    "nome": "Leite de Saquinho Integral Comevap 1L",
+    "preco": 5.39,
+    "estoque": 3,
+    "valorVenda": 6.39,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898080640635",
+    "nome": "Leite Desnatado Italac 1l",
+    "preco": 5.19,
+    "estoque": 12,
+    "valorVenda": 5.99,
+    "lucro": 0.8
+  },
+  {
+    "codigo": "7896051130123",
+    "nome": "Leite em Pó Integral Itambé 400g",
+    "preco": 15.9,
+    "estoque": 0,
+    "valorVenda": 17.0,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7898215152439",
+    "nome": "Leite em Pó Integral Piracanjuba 400g",
+    "preco": 14.89,
+    "estoque": 0,
+    "valorVenda": 16.89,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896112310440",
+    "nome": "Leite Fermentado Desnatado",
+    "preco": 7.99,
+    "estoque": 2,
+    "valorVenda": 9.99,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891164028237",
+    "nome": "Leite Integral Aurora 1l",
+    "preco": 4.89,
+    "estoque": 8,
+    "valorVenda": 5.99,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7898080640611",
+    "nome": "Leite Integral Italac 1L",
+    "preco": 4.9,
+    "estoque": 1,
+    "valorVenda": 5.99,
+    "lucro": 1.09
+  },
+  {
+    "codigo": "7896569405003",
+    "nome": "Leite Integral Lider 1L",
+    "preco": 4.79,
+    "estoque": 36,
+    "valorVenda": 5.99,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7898080640628",
+    "nome": "Leite Semi Italac 1l",
+    "preco": 5.19,
+    "estoque": 0,
+    "valorVenda": 5.99,
+    "lucro": 0.8
+  },
+  {
+    "codigo": "7896256600223",
+    "nome": "Leite Tirol 1L",
+    "preco": 4.8,
+    "estoque": 0,
+    "valorVenda": 5.99,
+    "lucro": 1.19
+  },
+  {
+    "codigo": "7898215152811",
+    "nome": "Leite Zero Lactose Pirancanjuba 1L",
+    "preco": 5.19,
+    "estoque": 2,
+    "valorVenda": 6.2,
+    "lucro": 1.01
+  },
+  {
+    "codigo": "7898969960014",
+    "nome": "Lenço Umidecido Sensitive",
+    "preco": 6.9,
+    "estoque": 0,
+    "valorVenda": 8.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7898936110558",
+    "nome": "Lenço Umidecidos Piqui Tucho 60Uni",
+    "preco": 6.39,
+    "estoque": 0,
+    "valorVenda": 8.5,
+    "lucro": 2.11
+  },
+  {
+    "codigo": "7891095911301",
+    "nome": "Lentilha Yoki 400g",
+    "preco": 8.49,
+    "estoque": 1,
+    "valorVenda": 10.49,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891035209901",
+    "nome": "Limpa Veja Floral 500ml",
+    "preco": 5.3,
+    "estoque": 1,
+    "valorVenda": 6.99,
+    "lucro": 1.69
+  },
+  {
+    "codigo": "7891035210006",
+    "nome": "Limpa Veja Original 500ml",
+    "preco": 5.0,
+    "estoque": 0,
+    "valorVenda": 6.99,
+    "lucro": 1.99
+  },
+  {
+    "codigo": "7891164005757",
+    "nome": "Linguiça Fininha Aurora 220g",
+    "preco": 9.49,
+    "estoque": 1,
+    "valorVenda": 11.49,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7897268100350",
+    "nome": "Linguiça Fininha Marba 215g",
+    "preco": 6.9,
+    "estoque": 0,
+    "valorVenda": 8.9,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7894904084227",
+    "nome": "Linguiça Suína Churrasco  5kg",
+    "preco": 79.8,
+    "estoque": 1,
+    "valorVenda": 83.9,
+    "lucro": 4.1
+  },
+  {
+    "codigo": "7896275940874",
+    "nome": "Linguiça Tipo Calabresa Frimesa 500g",
+    "preco": 14.55,
+    "estoque": 0,
+    "valorVenda": 16.55,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7891035502200",
+    "nome": "Lustra Móveis Lavanda Poliflor 200ml",
+    "preco": 11.49,
+    "estoque": 2,
+    "valorVenda": 14.49,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7896022205720",
+    "nome": "Macarrão Espaguete C/Ovos 500g",
+    "preco": 2.59,
+    "estoque": 0,
+    "valorVenda": 3.59,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896205788033",
+    "nome": "Macarrão Espaguete c/ovos Adria",
+    "preco": 2.99,
+    "estoque": 0,
+    "valorVenda": 3.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7896024210098",
+    "nome": "Macarrão Espaguete c/ovos Camil 500g",
+    "preco": 2.99,
+    "estoque": 2,
+    "valorVenda": 3.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898497683003",
+    "nome": "Macarrão Espaguete C/Ovos Select",
+    "preco": 2.89,
+    "estoque": 5,
+    "valorVenda": 3.99,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7896024210135",
+    "nome": "Macarrão Espaguete Camil 500g",
+    "preco": 3.29,
+    "estoque": 0,
+    "valorVenda": 5.29,
+    "lucro": 2.0
+  },
+  {
+    "codigo": "7896584301335",
+    "nome": "Macarrão Espaguete Ovos Fantástico 500g",
+    "preco": 2.69,
+    "estoque": 0,
+    "valorVenda": 4.99,
+    "lucro": 2.3
+  },
+  {
+    "codigo": "7896205788095",
+    "nome": "Macarrão Ninho C/Ovos Adria",
+    "preco": 3.99,
+    "estoque": 0,
+    "valorVenda": 4.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898497683010",
+    "nome": "Macarrão Parafuso C/Ovos Select",
+    "preco": 2.59,
+    "estoque": 1,
+    "valorVenda": 3.99,
+    "lucro": 1.4
+  },
+  {
+    "codigo": "7896005286593",
+    "nome": "Macarrão Parafuso Dona Benta 500g",
+    "preco": 3.64,
+    "estoque": 0,
+    "valorVenda": 5.8,
+    "lucro": 2.16
+  },
+  {
+    "codigo": "7896584301359",
+    "nome": "Macarrão Parafuso Ovos Fantástico 500g",
+    "preco": 2.69,
+    "estoque": 0,
+    "valorVenda": 4.99,
+    "lucro": 2.3
+  },
+  {
+    "codigo": "7896205788217",
+    "nome": "Macarrão Pena c/ovos Adria",
+    "preco": 2.99,
+    "estoque": 0,
+    "valorVenda": 3.99,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7898556015462",
+    "nome": "Maionese Frasco Pramesa 300g",
+    "preco": 4.66,
+    "estoque": 6,
+    "valorVenda": 5.99,
+    "lucro": 1.33
+  },
+  {
+    "codigo": "7894000050027",
+    "nome": "Maionese Hellmanns 250g",
+    "preco": 7.39,
+    "estoque": 3,
+    "valorVenda": 8.39,
+    "lucro": 1.0
+  },
+  {
+    "codigo": "7894000050034",
+    "nome": "Maionese Hellmann's 500g",
+    "preco": 9.75,
+    "estoque": 0,
+    "valorVenda": 12.75,
+    "lucro": 3.0
+  },
+  {
+    "codigo": "7891150072046",
+    "nome": "Maionese Hellmann's 657g",
+    "preco": 13.19,
+    "estoque": 0,
+    "valorVenda": 14.99,
+    "lucro": 1.8
+  },
+  {
+    "codigo": "7898556015035",
+    "nome": "Maionese Pramesa 200g",
+    "preco": 2.46,
+    "estoque": 6,
+    "valorVenda": 3.49,
+    "lucro": 1.03
+  },
+  {
+    "codigo": "7896102509434",
+    "nome": "Maionese Quero 200g",
+    "preco": 3.39,
+    "estoque": 4,
+    "valorVenda": 4.45,
+    "lucro": 1.06
+  },
+  {
+    "codigo": "7896112310013",
+    "nome": "Manteiga Taubaté 200g",
+    "preco": 11.69,
+    "estoque": 6,
+    "valorVenda": 12.99,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7894904271535",
+    "nome": "Margarina Delícia Com Sal 250g",
+    "preco": 3.19,
+    "estoque": 4,
+    "valorVenda": 3.99,
+    "lucro": 0.8
+  },
+  {
+    "codigo": "7894904271528",
+    "nome": "Margarina Delícia Com Sal 500g",
+    "preco": 5.79,
+    "estoque": 3,
+    "valorVenda": 6.99,
+    "lucro": 1.2
+  },
+  {
+    "codigo": "7894904574780",
+    "nome": "Margarina Doriana Com Sal 250g",
+    "preco": 3.55,
+    "estoque": 9,
+    "valorVenda": 4.99,
+    "lucro": 1.44
+  },
+  {
+    "codigo": "7894904571956",
+    "nome": "Margarina Doriana Cremosa Com Sal 500g",
+    "preco": 6.59,
+    "estoque": 3,
+    "valorVenda": 7.99,
+    "lucro": 1.4
+  },
+  {
+    "codigo": "7893000394117",
+    "nome": "Margarina Qualy Com Sal 250g",
+    "preco": 4.29,
+    "estoque": 9,
+    "valorVenda": 5.99,
+    "lucro": 1.7
+  },
+  {
+    "codigo": "7893000394209",
+    "nome": "Margarina Qualy Cremosa Com Sal 500g",
+    "preco": 7.75,
+    "estoque": 2,
+    "valorVenda": 8.99,
+    "lucro": 1.24
+  },
+  {
+    "codigo": "7893000383005",
+    "nome": "Margarina Qualy Cremosa S/Sal 500g",
+    "preco": 7.85,
+    "estoque": 2,
+    "valorVenda": 8.99,
+    "lucro": 1.14
+  },
+  {
+    "codigo": "7500435241748",
+    "nome": "Máscara Hidratante Pantene 550ml",
+    "preco": null,
+    "estoque": null,
+    "valorVenda": null,
+    "lucro": null
+  },
+  {
+    "codigo": "7500435241748",
+    "nome": "Máscara Hidratante Pantene 550ml",
+    "preco": 20.9,
+    "estoque": 1,
+    "valorVenda": 24.9,
+    "lucro": 4
+  },
+  {
+    "codigo": "7896279114660",
+    "nome": "Máscara Mega Hidratante Deita Cabelo 500g",
+    "preco": 14.5,
+    "estoque": 1,
+    "valorVenda": 17.5,
+    "lucro": 3
+  },
+  {
+    "codigo": "7891150096745",
+    "nome": "Máscara Reconstrução Dove 500g",
+    "preco": 26.9,
+    "estoque": 0,
+    "valorVenda": 30.9,
+    "lucro": 4
+  },
+  {
+    "codigo": "7898080641618",
+    "nome": "Massa de Bolo de Laranja Italac",
+    "preco": 5.19,
+    "estoque": 3,
+    "valorVenda": 6.19,
+    "lucro": 1
+  },
+  {
+    "codigo": "7898080641595",
+    "nome": "Massa de Bolo para Festa Italac",
+    "preco": 5.19,
+    "estoque": 3,
+    "valorVenda": 6.19,
+    "lucro": 1
+  },
+  {
+    "codigo": "7898080641588",
+    "nome": "Massa de Bolo Pronta Chocolate Italac 400g",
+    "preco": 3.99,
+    "estoque": 0,
+    "valorVenda": 4.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7898951850217",
+    "nome": "Massa de Lasanha Barilla 200g",
+    "preco": 3.49,
+    "estoque": 2,
+    "valorVenda": 4.49,
+    "lucro": 1
+  },
+  {
+    "codigo": "7896005281673",
+    "nome": "Massa de Lasanha Dona Benta 500g",
+    "preco": 6.29,
+    "estoque": 2,
+    "valorVenda": 8.29,
+    "lucro": 2
+  },
+  {
+    "codigo": "7896216100053",
+    "nome": "Massa de Mini Pizza Mezzani 400g",
+    "preco": 8.5,
+    "estoque": 2,
+    "valorVenda": 10.5,
+    "lucro": 2
+  },
+  {
+    "codigo": "7898460933166",
+    "nome": "Massa de Pastel Disco Select 500g",
+    "preco": 5.99,
+    "estoque": 3,
+    "valorVenda": 7.99,
+    "lucro": 2
+  },
+  {
+    "codigo": "7898460933135",
+    "nome": "Massa de Pastel em Rolo Select 2kg",
+    "preco": 17.9,
+    "estoque": 2,
+    "valorVenda": 20.9,
+    "lucro": 3
+  },
+  {
+    "codigo": "7896216100169",
+    "nome": "Massa de Pizza Mezzani 300g",
+    "preco": 6.5,
+    "estoque": 2,
+    "valorVenda": 8.5,
+    "lucro": 2
+  },
+  {
+    "codigo": "7898723630740",
+    "nome": "Massinha Unicórnio que Pula",
+    "preco": 13.9,
+    "estoque": 2,
+    "valorVenda": 20,
+    "lucro": 6.1
+  },
+  {
+    "codigo": "7891098038333",
+    "nome": "Matte Leão 16g",
+    "preco": 3.29,
+    "estoque": 1,
+    "valorVenda": 4.29,
+    "lucro": 1
+  },
+  {
+    "codigo": "7898990702904",
+    "nome": "Microfibra Colorido",
+    "preco": 3.2,
+    "estoque": 0,
+    "valorVenda": 4.99,
+    "lucro": 1.79
+  },
+  {
+    "codigo": "7899659900785",
+    "nome": "Milho Bonare em Lata",
+    "preco": 2.69,
+    "estoque": 0,
+    "valorVenda": 3.7,
+    "lucro": 1.01
+  },
+  {
+    "codigo": "7896064102872",
+    "nome": "Milho de Pipoca Campo Belo 500g",
+    "preco": 3.89,
+    "estoque": 0,
+    "valorVenda": 5.89,
+    "lucro": 1.99
+  },
+  {
+    "codigo": "7898416520723",
+    "nome": "Milho de Pipoca Kisabor 400g",
+    "preco": 3.39,
+    "estoque": 0,
+    "valorVenda": 5.5,
+    "lucro": 2.11
+  },
+  {
+    "codigo": "7891095911349",
+    "nome": "Milho de Pipoca Premium 400g",
+    "preco": 4.96,
+    "estoque": 3,
+    "valorVenda": 6.99,
+    "lucro": 2.03
+  },
+  {
+    "codigo": "7891095911356",
+    "nome": "Milho de Pipoca Yoki 400g",
+    "preco": 5.09,
+    "estoque": 0,
+    "valorVenda": 6.5,
+    "lucro": 1.41
+  },
+  {
+    "codigo": "A7897070170022A",
+    "nome": "Mini Fazendinha",
+    "preco": 12.9,
+    "estoque": 3,
+    "valorVenda": 19.9,
+    "lucro": 7
+  },
+  {
+    "codigo": "7891079013120",
+    "nome": "Miojo Bolonhesa Cup Noodles 68g",
+    "preco": 5.49,
+    "estoque": 2,
+    "valorVenda": 6.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7891079013083",
+    "nome": "Miojo Costela Cup Noodles 68g",
+    "preco": 5.49,
+    "estoque": 0,
+    "valorVenda": 6.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7891079000205",
+    "nome": "Miojo De Carne Nissin 80g",
+    "preco": 2.49,
+    "estoque": 0,
+    "valorVenda": 3.49,
+    "lucro": 1
+  },
+  {
+    "codigo": "7891079000229",
+    "nome": "Miojo De Frango Nissin 80g",
+    "preco": 2.49,
+    "estoque": 0,
+    "valorVenda": 3.49,
+    "lucro": 1
+  },
+  {
+    "codigo": "7891079013038",
+    "nome": "Miojo Galinha Caipira Cup Noodles 68g",
+    "preco": 4.3,
+    "estoque": 6,
+    "valorVenda": 6.3,
+    "lucro": 2
+  },
+  {
+    "codigo": "7891079000427",
+    "nome": "Miojo Talharim Nissin Bolonhesa",
+    "preco": 3.09,
+    "estoque": 5,
+    "valorVenda": 4.49,
+    "lucro": 1.4
+  },
+  {
+    "codigo": "7891079012772",
+    "nome": "Miojo Talharim Queijo Parmesão Nissin",
+    "preco": 3.09,
+    "estoque": 4,
+    "valorVenda": 4.49,
+    "lucro": 1.4
+  },
+  {
+    "codigo": "7891079001004",
+    "nome": "Miojo Turma da Mônica Carne",
+    "preco": 2.65,
+    "estoque": 7,
+    "valorVenda": 3.49,
+    "lucro": 0.84
+  },
+  {
+    "codigo": "7891079001011",
+    "nome": "Miojo Turma da Mônica Galinha",
+    "preco": 2.41,
+    "estoque": 1,
+    "valorVenda": 3.49,
+    "lucro": 0.84
+  },
+  {
+    "codigo": "7891079001028",
+    "nome": "Miojo Turma da Mônica Tomate",
+    "preco": 2.41,
+    "estoque": 7,
+    "valorVenda": 3.49,
+    "lucro": 1.08
+  },
+  {
+    "codigo": "7896025801196",
+    "nome": "Molho Alho Cepêra 150ml",
+    "preco": 4.49,
+    "estoque": 0,
+    "valorVenda": 5.49,
+    "lucro": 1
+  },
+  {
+    "codigo": "7896007811304",
+    "nome": "Molho de Pimenta Kenko 150ml",
+    "preco": 2.99,
+    "estoque": 5,
+    "valorVenda": 3.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7896036099988",
+    "nome": "Molho de Tomate Tradicional Pomarola 300g",
+    "preco": 2.75,
+    "estoque": 0,
+    "valorVenda": 3.5,
+    "lucro": 0.75
+  },
+  {
+    "codigo": "7898920223363",
+    "nome": "Molho de Tomate Tradicional Pramesa 300g",
+    "preco": 1.79,
+    "estoque": 3,
+    "valorVenda": 2.99,
+    "lucro": 1.2
+  },
+  {
+    "codigo": "7898460933869",
+    "nome": "Molho de Tomate Tradicional Select",
+    "preco": 1.19,
+    "estoque": 3,
+    "valorVenda": 2.49,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7896056100176",
+    "nome": "Molho Inglês Arrifana 150ml",
+    "preco": 2.99,
+    "estoque": 1,
+    "valorVenda": 3.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7897517206086",
+    "nome": "Molho Tomate Tradicional Fugini 300g",
+    "preco": 1.59,
+    "estoque": 0,
+    "valorVenda": 2.8,
+    "lucro": 1.21
+  },
+  {
+    "codigo": "7896102503661",
+    "nome": "Molho Tomate Tradicional Quero 240g",
+    "preco": 1.89,
+    "estoque": 0,
+    "valorVenda": 2.99,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7891515430153",
+    "nome": "Mortadela Perdigão 400g",
+    "preco": 5.19,
+    "estoque": 1,
+    "valorVenda": 6.49,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7896275920838",
+    "nome": "Mortandela Bologna Frimesa 200g",
+    "preco": 4.23,
+    "estoque": 1,
+    "valorVenda": 5.99,
+    "lucro": 1.76
+  },
+  {
+    "codigo": "7891515434311",
+    "nome": "Mortandela Defumada Perdigão 200g",
+    "preco": 6.93,
+    "estoque": 2,
+    "valorVenda": 7.99,
+    "lucro": 1.06
+  },
+  {
+    "codigo": "7896007870875",
+    "nome": "Mostarda Kenko 200g",
+    "preco": 3.99,
+    "estoque": 6,
+    "valorVenda": 4.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7896102509144",
+    "nome": "Mostarda Quero 190g",
+    "preco": 5.22,
+    "estoque": 2,
+    "valorVenda": 7.22,
+    "lucro": 2
+  },
+  {
+    "codigo": "7891000357095",
+    "nome": "Mucilon Arroz Nestle 300g",
+    "preco": 11.98,
+    "estoque": 1,
+    "valorVenda": 13.98,
+    "lucro": 2
+  },
+  {
+    "codigo": "7891000357132",
+    "nome": "Mucilon Milho Nestle 300g",
+    "preco": 11.98,
+    "estoque": 0,
+    "valorVenda": 13.98,
+    "lucro": 2
+  },
+  {
+    "codigo": "7891035618543",
+    "nome": "Multi inseticida SBP380ml",
+    "preco": 17.8,
+    "estoque": 1,
+    "valorVenda": 19.8,
+    "lucro": 2
+  },
+  {
+    "codigo": "7891242211551",
+    "nome": "Multiuso Cloro ativo UAU 500ml",
+    "preco": 7.05,
+    "estoque": 6,
+    "valorVenda": 8.29,
+    "lucro": 1.24
+  },
+  {
+    "codigo": "7891242224025",
+    "nome": "Multiuso Rosas e Sedução UAU 500ml",
+    "preco": 4.15,
+    "estoque": 6,
+    "valorVenda": 5.15,
+    "lucro": 1
+  },
+  {
+    "codigo": "7898955617526",
+    "nome": "Mussarela Président 150g",
+    "preco": 8.75,
+    "estoque": 0,
+    "valorVenda": 10.75,
+    "lucro": 2
+  },
+  {
+    "codigo": "7891097103841",
+    "nome": "Mussarela Président 300g",
+    "preco": 17.55,
+    "estoque": 0,
+    "valorVenda": 19.55,
+    "lucro": 2
+  },
+  {
+    "codigo": "7891000379585",
+    "nome": "Nescau Nestle 200g",
+    "preco": 5.99,
+    "estoque": 2,
+    "valorVenda": 6.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7891000412855",
+    "nome": "Nescau Nestle 350g",
+    "preco": 8.99,
+    "estoque": 3,
+    "valorVenda": 10.99,
+    "lucro": 2
+  },
+  {
+    "codigo": "7891000104101",
+    "nome": "Nesquik Morango Nestle 380g",
+    "preco": 14.9,
+    "estoque": 3,
+    "valorVenda": 18.99,
+    "lucro": 4.09
+  },
+  {
+    "codigo": "7891000098950",
+    "nome": "Neston 3 Cereais 210g",
+    "preco": 8.59,
+    "estoque": 2,
+    "valorVenda": 10.49,
+    "lucro": 1.9
+  },
+  {
+    "codigo": "7898024395232",
+    "nome": "Nutella 140g",
+    "preco": 11.49,
+    "estoque": 1,
+    "valorVenda": 13.49,
+    "lucro": 2
+  },
+  {
+    "codigo": "7898024394181",
+    "nome": "Nutella 350g",
+    "preco": 29.9,
+    "estoque": 1,
+    "valorVenda": 32.9,
+    "lucro": 3
+  },
+  {
+    "codigo": "7896279600538",
+    "nome": "Óleo de Soja Coamo",
+    "preco": 6.95,
+    "estoque": 0,
+    "valorVenda": 8.99,
+    "lucro": 2.04
+  },
+  {
+    "codigo": "7896036090244",
+    "nome": "Óleo de Soja Liza 900ml",
+    "preco": 6.79,
+    "estoque": 20,
+    "valorVenda": 8.99,
+    "lucro": 2.2
+  },
+  {
+    "codigo": "7898497682761",
+    "nome": "Óleo de Soja Select",
+    "preco": 7,
+    "estoque": 0,
+    "valorVenda": 8.99,
+    "lucro": 1.99
+  },
+  {
+    "codigo": "7898247780297",
+    "nome": "Óleo Soja Vitaliv 900ml",
+    "preco": 6.85,
+    "estoque": 23,
+    "valorVenda": 8.99,
+    "lucro": 2.14
+  },
+  {
+    "codigo": "7891095154067",
+    "nome": "Orégano Kitano 10g",
+    "preco": 3.79,
+    "estoque": 2,
+    "valorVenda": 4.79,
+    "lucro": 1
+  },
+  {
+    "codigo": "7896466203146",
+    "nome": "Ovinho de Páscoa Roma",
+    "preco": 1.84,
+    "estoque": 0,
+    "valorVenda": 2.5,
+    "lucro": 0.66
+  },
+  {
+    "codigo": "7898194600624",
+    "nome": "Ovo Branco Jumbo 20Uni",
+    "preco": 16.9,
+    "estoque": 0,
+    "valorVenda": 20.9,
+    "lucro": 4
+  },
+  {
+    "codigo": "7898912646149",
+    "nome": "Ovo de Pascoa Chocolate ao Leite Divino Vicio 225g",
+    "preco": 29.9,
+    "estoque": 0,
+    "valorVenda": 32.9,
+    "lucro": 3
+  },
+  {
+    "codigo": "7622202283352",
+    "nome": "Ovo de Pascoa Chocolate Branco Lacta 162g",
+    "preco": 43.99,
+    "estoque": 0,
+    "valorVenda": 46.99,
+    "lucro": 3
+  },
+  {
+    "codigo": "7891000390504",
+    "nome": "Ovo de Pascoa Crocante Garoto 227g",
+    "preco": 39.9,
+    "estoque": 1,
+    "valorVenda": 42.9,
+    "lucro": 3
+  },
+  {
+    "codigo": "7896982100202",
+    "nome": "Ovo Jumbo 10Uni",
+    "preco": 6.49,
+    "estoque": 0,
+    "valorVenda": 11.9,
+    "lucro": 5.41
+  },
+  {
+    "codigo": "7896299605377",
+    "nome": "Ovo Pascoa Chocolate ao Leite Topcau 210g",
+    "preco": 39.9,
+    "estoque": 0,
+    "valorVenda": 42.9,
+    "lucro": 3
+  },
+  {
+    "codigo": "7896299609405",
+    "nome": "Ovo Pascoa Lol Chocolate ao Leite Topcau 80g",
+    "preco": 18.9,
+    "estoque": 0,
+    "valorVenda": 22.9,
+    "lucro": 4
+  },
+  {
+    "codigo": "7891000408513",
+    "nome": "Ovo Pascoa Serenata de Amor Garoto 217,7g",
+    "preco": 43.9,
+    "estoque": 3,
+    "valorVenda": 46.9,
+    "lucro": 3
+  },
+  {
+    "codigo": "7898912646552",
+    "nome": "Ovo Pascoa Tom Chocolate ao Leite Divino Kids 80g",
+    "preco": 18.7,
+    "estoque": 0,
+    "valorVenda": 22.9,
+    "lucro": 4.2
+  },
+  {
+    "codigo": "7898194609993",
+    "nome": "Ovos de Codorna Katayama 30Uni",
+    "preco": 4.99,
+    "estoque": 2,
+    "valorVenda": 6.99,
+    "lucro": 2
+  },
+  {
+    "codigo": "7896001001459",
+    "nome": "Pa Lixo Noviça Clipa",
+    "preco": 14.6,
+    "estoque": 1,
+    "valorVenda": 15.99,
+    "lucro": 1.39
+  },
+  {
+    "codigo": "7896336015565",
+    "nome": "Paçoquita Santa Hellena 45g",
+    "preco": 1.8,
+    "estoque": 33,
+    "valorVenda": 2.5,
+    "lucro": 0.7
+  },
+  {
+    "codigo": "7898205206418",
+    "nome": "Pacote Folha A4 Allmax 500Uni",
+    "preco": 28.9,
+    "estoque": 2,
+    "valorVenda": 29.9,
+    "lucro": 1
+  },
+  {
+    "codigo": "7896007952144",
+    "nome": "Palito Fiat Lux 100Uni",
+    "preco": 0.69,
+    "estoque": 22,
+    "valorVenda": 1.5,
+    "lucro": 0.81
+  },
+  {
+    "codigo": "7898990702225",
+    "nome": "Pano Branco",
+    "preco": 2.3,
+    "estoque": 0,
+    "valorVenda": 3.5,
+    "lucro": 0.8
+  },
+  {
+    "codigo": "7898990702171",
+    "nome": "Pano Branco Grande",
+    "preco": 3.3,
+    "estoque": 3,
+    "valorVenda": 5,
+    "lucro": 1.19
+  },
+  {
+    "codigo": "7898951616028",
+    "nome": "Pano Chadrez",
+    "preco": 2.3,
+    "estoque": 3,
+    "valorVenda": 3.5,
+    "lucro": 1.79
+  },
+  {
+    "codigo": "7897750770429",
+    "nome": "Pano de Chão Alklin 3Uni",
+    "preco": 8.9,
+    "estoque": 1,
+    "valorVenda": 11.9,
+    "lucro": 1
+  },
+  {
+    "codigo": "7898990702263",
+    "nome": "Pano de Prato",
+    "preco": 2.3,
+    "estoque": 3,
+    "valorVenda": 3.5,
+    "lucro": 1.14
+  },
+  {
+    "codigo": "7891040003181",
+    "nome": "Pano Multiuso Azul Scotch Brite 3M",
+    "preco": 9.75,
+    "estoque": 0,
+    "valorVenda": 11.75,
+    "lucro": 1
+  },
+  {
+    "codigo": "7896001049055",
+    "nome": "Pano Multiuso EsfreBom Azul",
+    "preco": 5.9,
+    "estoque": 1,
+    "valorVenda": 6.9,
+    "lucro": 1
+  },
+  {
+    "codigo": "7896001049079",
+    "nome": "Pano Multiuso EsfreBom Verde",
+    "preco": 6.2,
+    "estoque": 0,
+    "valorVenda": 7.2,
+    "lucro": 2.49
+  },
+  {
+    "codigo": "7891203010605",
+    "nome": "Pão Bisnaguinhas Panco",
+    "preco": 8.49,
+    "estoque": 1,
+    "valorVenda": 9.49,
+    "lucro": 2
+  },
+  {
+    "codigo": "7898460933050",
+    "nome": "Pão de Forma Integral Select",
+    "preco": 6.49,
+    "estoque": 1,
+    "valorVenda": 7.99,
+    "lucro": 2.09
+  },
+  {
+    "codigo": "7897972005392",
+    "nome": "Pão de Forma Kim 400g",
+    "preco": 5.89,
+    "estoque": 0,
+    "valorVenda": 6.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7891203010056",
+    "nome": "Pão de Forma Panco",
+    "preco": 8.99,
+    "estoque": 0,
+    "valorVenda": 9.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7898497680323",
+    "nome": "Pão de Forma Tradicional Select",
+    "preco": 5.85,
+    "estoque": 0,
+    "valorVenda": 6.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7891962051338",
+    "nome": "Pão de forma Tradicional Visconti 400g",
+    "preco": 4.59,
+    "estoque": 7,
+    "valorVenda": 6.99,
+    "lucro": 2.4
+  },
+  {
+    "codigo": "7898665540732",
+    "nome": "Pão de Queijo Biaccino 1kg",
+    "preco": 17.25,
+    "estoque": 4,
+    "valorVenda": 19.99,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7898665540770",
+    "nome": "Pão de Queijo Biaccino 400g",
+    "preco": 6.28,
+    "estoque": 30,
+    "valorVenda": 8.99,
+    "lucro": 2.71
+  },
+  {
+    "codigo": "7896074606940",
+    "nome": "Pão de Queijo Congelado São Geraldo 800g",
+    "preco": 9.9,
+    "estoque": 0,
+    "valorVenda": 12.9,
+    "lucro": 0.76
+  },
+  {
+    "codigo": "7896228101796",
+    "nome": "Pão de Queijo Coquetel 1kg",
+    "preco": 18.5,
+    "estoque": 1,
+    "valorVenda": 19.9,
+    "lucro": 1.49
+  },
+  {
+    "codigo": "7898901814757",
+    "nome": "Pão de QueijoTop",
+    "preco": 9.9,
+    "estoque": 1,
+    "valorVenda": 12.9,
+    "lucro": 1
+  },
+  {
+    "codigo": "7891962051345",
+    "nome": "Pão Integral Visconti 400g",
+    "preco": 5.59,
+    "estoque": 9,
+    "valorVenda": 7.99,
+    "lucro": 2.4
+  },
+  {
+    "codigo": "7898930672472",
+    "nome": "Papel Alumínio Grande Wyda",
+    "preco": 8.39,
+    "estoque": 0,
+    "valorVenda": 10.39,
+    "lucro": 1.6
+  },
+  {
+    "codigo": "7898930672335",
+    "nome": "Papel Filme Wyda 30m",
+    "preco": 5.99,
+    "estoque": 1,
+    "valorVenda": 7.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7891172421174",
+    "nome": "Papel Higiênico Folha Dupla c/4 Neve",
+    "preco": 7.5,
+    "estoque": 6,
+    "valorVenda": 8.49,
+    "lucro": 1
+  },
+  {
+    "codigo": "7898962794067",
+    "nome": "Papel Higiênico Folha Dupla Max 12Uni",
+    "preco": 17.99,
+    "estoque": 0,
+    "valorVenda": 21.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7896110000176",
+    "nome": "Papel Higiênico Folha Dupla Personal 4Uni",
+    "preco": 6.69,
+    "estoque": 0,
+    "valorVenda": 8.7,
+    "lucro": 1
+  },
+  {
+    "codigo": "7898460932213",
+    "nome": "Papel Higiênico Folha Dupla Select C/12",
+    "preco": 13.9,
+    "estoque": 5,
+    "valorVenda": 15.9,
+    "lucro": 2
+  },
+  {
+    "codigo": "7898497686394",
+    "nome": "Papel Higiênico Folha Simples c/4 Select",
+    "preco": 3.9,
+    "estoque": 22,
+    "valorVenda": 5.99,
+    "lucro": 1.39
+  },
+  {
+    "codigo": "7896110091440",
+    "nome": "Papel Higiênico Folha Simples Personal 4Uni",
+    "preco": 4.23,
+    "estoque": 0,
+    "valorVenda": 6.5,
+    "lucro": 2
+  },
+  {
+    "codigo": "7898497685984",
+    "nome": "Papel Higiênico Select C/16",
+    "preco": 21.5,
+    "estoque": 0,
+    "valorVenda": 23.5,
+    "lucro": 2
+  },
+  {
+    "codigo": "7896061997600",
+    "nome": "Papel Toalha Coquetel 2 rolos",
+    "preco": 3.69,
+    "estoque": 0,
+    "valorVenda": 5.69,
+    "lucro": 2.44
+  },
+  {
+    "codigo": "7898460932220",
+    "nome": "Papel Toalha Select",
+    "preco": 4.9,
+    "estoque": 0,
+    "valorVenda": 5.9,
+    "lucro": 2
+  },
+  {
+    "codigo": "7896075301080",
+    "nome": "Papel Toalha Yuri",
+    "preco": 3.2,
+    "estoque": 5,
+    "valorVenda": 3.99,
+    "lucro": 2.01
+  },
+  {
+    "codigo": "7893000025653",
+    "nome": "Pate Sadia Peito de Peru",
+    "preco": 4.19,
+    "estoque": 1,
+    "valorVenda": 4.99,
+    "lucro": 3
+  },
+  {
+    "codigo": "7893000004757",
+    "nome": "Pate Sadia Presunto",
+    "preco": 3.95,
+    "estoque": 0,
+    "valorVenda": 4.99,
+    "lucro": 2
+  },
+  {
+    "codigo": "7898247262762",
+    "nome": "Pé de Moleque Nbonn",
+    "preco": 1.03,
+    "estoque": 6,
+    "valorVenda": 2,
+    "lucro": 1
+  },
+  {
+    "codigo": "7896082500858",
+    "nome": "Peixe Congelado Costa Sul 800g",
+    "preco": 14.8,
+    "estoque": 0,
+    "valorVenda": 18.8,
+    "lucro": 1
+  },
+  {
+    "codigo": "7896082500520",
+    "nome": "Peixe Pescada Costa Sul 800g",
+    "preco": 29.9,
+    "estoque": 0,
+    "valorVenda": 33.9,
+    "lucro": 1
+  },
+  {
+    "codigo": "7891527069365",
+    "nome": "Peixe Posta de Tilápia Copacol 800g",
+    "preco": 19.5,
+    "estoque": 0,
+    "valorVenda": 23.5,
+    "lucro": 2
+  },
+  {
+    "codigo": "7892840813130",
+    "nome": "Pepsi Lata 269",
+    "preco": 2.19,
+    "estoque": 0,
+    "valorVenda": 4,
+    "lucro": 1.09
+  },
+  {
+    "codigo": "7896067200186",
+    "nome": "Pilha Alcalina Panasonic 2Uni",
+    "preco": 9.49,
+    "estoque": 1,
+    "valorVenda": 12.5,
+    "lucro": 1
+  },
+  {
+    "codigo": "7898960982374",
+    "nome": "Pimenta Biquinho Da Terrinha 260g",
+    "preco": 12.99,
+    "estoque": 0,
+    "valorVenda": 15.99,
+    "lucro": 2
+  },
+  {
+    "codigo": "7898931140307",
+    "nome": "Pipoca Doce Ama Vita 80g",
+    "preco": 1.59,
+    "estoque": 3,
+    "valorVenda": 2.99,
+    "lucro": 2
+  },
+  {
+    "codigo": "7898931140253",
+    "nome": "Pipoca doce AmaVita 40g",
+    "preco": 0.89,
+    "estoque": 2,
+    "valorVenda": 2,
+    "lucro": 1
+  },
+  {
+    "codigo": "7896045320615",
+    "nome": "Pipoca Doce Caramelizada Magitlec 50g",
+    "preco": 1.75,
+    "estoque": 0,
+    "valorVenda": 2.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7896045320363",
+    "nome": "Pipoca Doce Magitlec 40g",
+    "preco": 1.2,
+    "estoque": 2,
+    "valorVenda": 2,
+    "lucro": 0.8
+  },
+  {
+    "codigo": "7891095100934",
+    "nome": "Pipoca Micro-Ondas Manteiga Yoki 100g",
+    "preco": 3.99,
+    "estoque": 1,
+    "valorVenda": 4.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7898416527074",
+    "nome": "Pipoca Micro-Ondas Bacon Ki Sabor 100g",
+    "preco": 2.49,
+    "estoque": 2,
+    "valorVenda": 3.99,
+    "lucro": 1.79
+  },
+  {
+    "codigo": "7891095100729",
+    "nome": "Pipoca Micro-Ondas Bacon Yoki 100g",
+    "preco": 3.35,
+    "estoque": 6,
+    "valorVenda": 4.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7891095008452",
+    "nome": "Pipoca Microondas Manteiga de Cinema 100g",
+    "preco": 3.35,
+    "estoque": 2,
+    "valorVenda": 4.99,
+    "lucro": 1.64
+  },
+  {
+    "codigo": "7898416527081",
+    "nome": "Pipoca Micro-Ondas Mateiga Ki Sabor 100g",
+    "preco": 2.49,
+    "estoque": 2,
+    "valorVenda": 3.99,
+    "lucro": 1.2
+  },
+  {
+    "codigo": "7898937864931",
+    "nome": "Pipoca Micro-Ondas Natural Ki Sabor 100g",
+    "preco": 2.29,
+    "estoque": 2,
+    "valorVenda": 3.99,
+    "lucro": 1.2
+  },
+  {
+    "codigo": "7891118025909",
+    "nome": "Pirulito Big Big Arcor",
+    "preco": 0.32,
+    "estoque": 1,
+    "valorVenda": 0.5,
+    "lucro": 1.7
+  },
+  {
+    "codigo": "7896306625589",
+    "nome": "Pirulito Blong Beijo",
+    "preco": 0.62,
+    "estoque": 24,
+    "valorVenda": 1,
+    "lucro": 0.38
+  },
+  {
+    "codigo": "7891118025886",
+    "nome": "Pirulito Framboesa 7belo",
+    "preco": 0.28,
+    "estoque": 17,
+    "valorVenda": 0.5,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7896306607820",
+    "nome": "Pirulito Maçã do Amor",
+    "preco": 0.41,
+    "estoque": 10,
+    "valorVenda": 0.8,
+    "lucro": 0.39
+  },
+  {
+    "codigo": "7898656685091",
+    "nome": "Pirulito Polpito Princesas",
+    "preco": 2.2,
+    "estoque": 8,
+    "valorVenda": 3.5,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7891164026424",
+    "nome": "Pizza Calabresa Aurora 460g",
+    "preco": 13.9,
+    "estoque": 3,
+    "valorVenda": 16.9,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7891164026462",
+    "nome": "Pizza de Frango Aurora 460g",
+    "preco": 13.9,
+    "estoque": 3,
+    "valorVenda": 16.9,
+    "lucro": 1.4
+  },
+  {
+    "codigo": "7891164026417",
+    "nome": "Pizza de Mussarela Aurora 440g",
+    "preco": 13.9,
+    "estoque": 1,
+    "valorVenda": 16.9,
+    "lucro": 2.1
+  },
+  {
+    "codigo": "7894904326259",
+    "nome": "Pizza Seara 4 Queijos",
+    "preco": 13.8,
+    "estoque": 1,
+    "valorVenda": 16.9,
+    "lucro": 3.1
+  },
+  {
+    "codigo": "7898656685428",
+    "nome": "Poplito Azeflash",
+    "preco": 2.2,
+    "estoque": 3,
+    "valorVenda": 3.5,
+    "lucro": 1.14
+  },
+  {
+    "codigo": "7898656685152",
+    "nome": "Poplito Beijinho ",
+    "preco": 2.2,
+    "estoque": 0,
+    "valorVenda": 3.5,
+    "lucro": 2
+  },
+  {
+    "codigo": "7897698237060",
+    "nome": "Pote Mb",
+    "preco": 1.21,
+    "estoque": 23,
+    "valorVenda": 2.99,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7898943000460",
+    "nome": "Prato Descartável Branco Raso 18cm",
+    "preco": 2.49,
+    "estoque": 10,
+    "valorVenda": 4.49,
+    "lucro": 1.34
+  },
+  {
+    "codigo": "7898943000392",
+    "nome": "Prato Razo Descartavel Azul Festa Fácil 10Uni",
+    "preco": 1.79,
+    "estoque": 10,
+    "valorVenda": 3.5,
+    "lucro": 1.29
+  },
+  {
+    "codigo": "7898943000378",
+    "nome": "Prato Razo Descartavel Rosa Festa Fácil 10Uni",
+    "preco": 1.79,
+    "estoque": 10,
+    "valorVenda": 3.5,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7896051099918",
+    "nome": "Prendedor de Roupa de Madeira c/12",
+    "preco": 3.7,
+    "estoque": 1,
+    "valorVenda": 4.99,
+    "lucro": 2
+  },
+  {
+    "codigo": "7500435154420",
+    "nome": "Prestobarba 2 Laminas Gillette",
+    "preco": 2.5,
+    "estoque": 9,
+    "valorVenda": 3.5,
+    "lucro": 1.09
+  },
+  {
+    "codigo": "7894904268511",
+    "nome": "Presunto Cosido Seara 180g",
+    "preco": 9.49,
+    "estoque": 1,
+    "valorVenda": 11.49,
+    "lucro": 2
+  },
+  {
+    "codigo": "7898955617519",
+    "nome": "Queijo Prato Président 150g",
+    "preco": 8.75,
+    "estoque": 0,
+    "valorVenda": 10.75,
+    "lucro": 1.19
+  },
+  {
+    "codigo": "7891999970053",
+    "nome": "Queijo Ralado Vigor 50g",
+    "preco": 4.99,
+    "estoque": 0,
+    "valorVenda": 6.5,
+    "lucro": 1
+  },
+  {
+    "codigo": "7898080642660",
+    "nome": "Queijo-Ralado Italac 40g",
+    "preco": 4.39,
+    "estoque": 0,
+    "valorVenda": 5.99,
+    "lucro": 2
+  },
+  {
+    "codigo": "7896029087336",
+    "nome": "Ração Carne Adulto Pedigree 900g",
+    "preco": 12.9,
+    "estoque": 0,
+    "valorVenda": 15.9,
+    "lucro": 2
+  },
+  {
+    "codigo": "7896029083505",
+    "nome": "Ração Pedigree Adulto 900g",
+    "preco": 19,
+    "estoque": 0,
+    "valorVenda": 21.9,
+    "lucro": 2.9
+  },
+  {
+    "codigo": "7896029083482",
+    "nome": "Ração Pedigree Filhote 900g",
+    "preco": 19,
+    "estoque": 1,
+    "valorVenda": 21.9,
+    "lucro": 2.9
+  },
+  {
+    "codigo": "7896029082447",
+    "nome": "Ração Pedigree Raças Pequenas 900g",
+    "preco": 19,
+    "estoque": 0,
+    "valorVenda": 21.9,
+    "lucro": 2.99
+  },
+  {
+    "codigo": "7894900051513",
+    "nome": "Refri Fanta UVA 2L",
+    "preco": 7.5,
+    "estoque": 4,
+    "valorVenda": 10,
+    "lucro": 3
+  },
+  {
+    "codigo": "7896718700140",
+    "nome": "Refrigerante Frutuba Guaraná 2l",
+    "preco": 3.4,
+    "estoque": 11,
+    "valorVenda": 6,
+    "lucro": 1.54
+  },
+  {
+    "codigo": "7891991012867",
+    "nome": "Refrigerante Guaraná Lata 269ml",
+    "preco": 2.39,
+    "estoque": 1,
+    "valorVenda": 4,
+    "lucro": 1.99
+  },
+  {
+    "codigo": "7896186300132",
+    "nome": "Refrigerante Maçã Xereta 2l",
+    "preco": 4.09,
+    "estoque": 1,
+    "valorVenda": 8,
+    "lucro": 1.14
+  },
+  {
+    "codigo": "7896213306076",
+    "nome": "Removedor de Esmalte Beira Alta 90ml",
+    "preco": 2.15,
+    "estoque": 5,
+    "valorVenda": 3.5,
+    "lucro": 2
+  },
+  {
+    "codigo": "7896353301177",
+    "nome": "Requeijão Cremoso Cheddar",
+    "preco": 16.79,
+    "estoque": 0,
+    "valorVenda": 18.79,
+    "lucro": 1.79
+  },
+  {
+    "codigo": "7891999144485",
+    "nome": "Requeijão Cremoso Tradicional Vigor 200g",
+    "preco": 8.29,
+    "estoque": 4,
+    "valorVenda": 9.99,
+    "lucro": 1.7
+  },
+  {
+    "codigo": "7898919501854",
+    "nome": "Rocambole Doce de Leite Milla",
+    "preco": 2.78,
+    "estoque": 5,
+    "valorVenda": 3,
+    "lucro": 1.04
+  },
+  {
+    "codigo": "7898919501830",
+    "nome": "Rocambole Goiabada Milla",
+    "preco": 2.78,
+    "estoque": 6,
+    "valorVenda": 3,
+    "lucro": 2.74
+  },
+  {
+    "codigo": "7896001020252",
+    "nome": "Rodo Brilhus 32,5cm",
+    "preco": 18.05,
+    "estoque": 1,
+    "valorVenda": 20.49,
+    "lucro": 0.81
+  },
+  {
+    "codigo": "7896001020283",
+    "nome": "Rodo Brilhus 42,5cm",
+    "preco": 19.7,
+    "estoque": 1,
+    "valorVenda": 21.7,
+    "lucro": 0.81
+  },
+  {
+    "codigo": "7898927001278",
+    "nome": "Rosca de Coco 160g",
+    "preco": 6,
+    "estoque": 1,
+    "valorVenda": 7,
+    "lucro": 1
+  },
+  {
+    "codigo": "7896071030014",
+    "nome": "Rosquinha Chocolate Mabel 300g",
+    "preco": 4.29,
+    "estoque": 1,
+    "valorVenda": 6.99,
+    "lucro": 3
+  },
+  {
+    "codigo": "7891203021106",
+    "nome": "Rosquinha Coco Panco 500g",
+    "preco": 6.89,
+    "estoque": 2,
+    "valorVenda": 7.99,
+    "lucro": 4
+  },
+  {
+    "codigo": "7892840823030",
+    "nome": "Ruffles Cebola 68g",
+    "preco": 7.49,
+    "estoque": 0,
+    "valorVenda": 9.49,
+    "lucro": 1.49
+  },
+  {
+    "codigo": "7892840823054",
+    "nome": "Ruffles Original 68g",
+    "preco": 7.49,
+    "estoque": 1,
+    "valorVenda": 9.49,
+    "lucro": 2
+  },
+  {
+    "codigo": "7896098905999",
+    "nome": "Sabão em Barra Coco Ypê 180g",
+    "preco": 3.6,
+    "estoque": 0,
+    "valorVenda": 4.5,
+    "lucro": 2
+  },
+  {
+    "codigo": "7896098905913",
+    "nome": "Sabão em Barra Neutro Ypê 180g",
+    "preco": 2.95,
+    "estoque": 0,
+    "valorVenda": 3.5,
+    "lucro": 2
+  },
+  {
+    "codigo": "7896098909744",
+    "nome": "Sabão em Pó Azul Tixan 800g",
+    "preco": 8.99,
+    "estoque": 0,
+    "valorVenda": 11.99,
+    "lucro": 2
+  },
+  {
+    "codigo": "7899449496672",
+    "nome": "Sabão em Pó Barbarex 1kg",
+    "preco": 5.13,
+    "estoque": 9,
+    "valorVenda": 6.49,
+    "lucro": 1.36
+  },
+  {
+    "codigo": "7891150092211",
+    "nome": "Sabão em Pó Branco Absoluto Omo 360g",
+    "preco": 7.89,
+    "estoque": 0,
+    "valorVenda": 10.89,
+    "lucro": 2
+  },
+  {
+    "codigo": "7891150092204",
+    "nome": "Sabão em Pó Branco Absoluto Omo 720g",
+    "preco": 14.8,
+    "estoque": 0,
+    "valorVenda": 17.8,
+    "lucro": 1
+  },
+  {
+    "codigo": "7891150091481",
+    "nome": "Sabão em pó Brilhante Higiene Total 800g",
+    "preco": 10.25,
+    "estoque": 1,
+    "valorVenda": 11.99,
+    "lucro": 2.01
+  },
+  {
+    "codigo": "7891150080188",
+    "nome": "Sabão em Pó Lavanda Omo 800g",
+    "preco": 14.8,
+    "estoque": 0,
+    "valorVenda": 17.8,
+    "lucro": 1.51
+  },
+  {
+    "codigo": "7891150086524",
+    "nome": "Sabão em Pó Limpeza Total Brilhante 800g",
+    "preco": 9.7,
+    "estoque": 0,
+    "valorVenda": 12.7,
+    "lucro": 1.2
+  },
+  {
+    "codigo": "7891150086777",
+    "nome": "Sabão em Pó Mix de Flores Surf 800g",
+    "preco": 7.5,
+    "estoque": 2,
+    "valorVenda": 8.9,
+    "lucro": 1
+  },
+  {
+    "codigo": "7896098909737",
+    "nome": "Sabão em Pó Rosa Tixan 400g",
+    "preco": 4.99,
+    "estoque": null,
+    "valorVenda": 6.99,
+    "lucro": 2
+  },
+  {
+    "codigo": "7896098909751",
+    "nome": "Sabão em Pó Rosa Tixan 800g",
+    "preco": 8.99,
+    "estoque": 1,
+    "valorVenda": 10.49,
+    "lucro": 2
+  },
+  {
+    "codigo": "7891150086784",
+    "nome": "Sabão em Pó Surf Lavada R 800g",
+    "preco": 7.99,
+    "estoque": 2,
+    "valorVenda": 8.9,
+    "lucro": 2
+  },
+  {
+    "codigo": "7897664171701",
+    "nome": "Sabonete Azul Albany",
+    "preco": 1.45,
+    "estoque": 10,
+    "valorVenda": 2.99,
+    "lucro": 1.04
+  },
+  {
+    "codigo": "7898422746759",
+    "nome": "Sabonete Branco Dove 90g",
+    "preco": 3.4,
+    "estoque": 7,
+    "valorVenda": 4.8,
+    "lucro": 0.8
+  },
+  {
+    "codigo": "7897664171718",
+    "nome": "Sabonete Coco Albany",
+    "preco": 1.45,
+    "estoque": 4,
+    "valorVenda": 2.99,
+    "lucro": 2.05
+  },
+  {
+    "codigo": "7891010005757",
+    "nome": "Sabonete de Glicerina Baby Johnsons",
+    "preco": 12.99,
+    "estoque": 1,
+    "valorVenda": 14.99,
+    "lucro": 2
+  },
+  {
+    "codigo": "7896098902226",
+    "nome": "Sabonete Flor de Ypê",
+    "preco": 1.4,
+    "estoque": 12,
+    "valorVenda": 2.4,
+    "lucro": 2
+  },
+  {
+    "codigo": "7896098902233",
+    "nome": "Sabonete Flor de Ypê Maçã e Framboesa",
+    "preco": 1.4,
+    "estoque": 9,
+    "valorVenda": 2.4,
+    "lucro": 1
+  },
+  {
+    "codigo": "7891176117349",
+    "nome": "Sabonete Jasmim Francis Intenso 85g",
+    "preco": 1.75,
+    "estoque": 7,
+    "valorVenda": 2.99,
+    "lucro": 1.4
+  },
+  {
+    "codigo": "7891176117486",
+    "nome": "Sabonete Lírio D'água Francis Intenso 85g",
+    "preco": 1.75,
+    "estoque": 4,
+    "valorVenda": 2.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7891150095304",
+    "nome": "Sabonete Óleo de Amêndoas Lux",
+    "preco": 1.99,
+    "estoque": 4,
+    "valorVenda": 3.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7896512918536",
+    "nome": "Sabonete Phebo Raiz do Oriente 90g",
+    "preco": 1.2,
+    "estoque": 0,
+    "valorVenda": 2,
+    "lucro": 1
+  },
+  {
+    "codigo": "7897664171725",
+    "nome": "Sabonete Rosa Albany",
+    "preco": 1.45,
+    "estoque": 7,
+    "valorVenda": 2.99,
+    "lucro": 1.6
+  },
+  {
+    "codigo": "7898226515223",
+    "nome": "Saco de Lixo 50L C/30Sacos",
+    "preco": 18.8,
+    "estoque": 1,
+    "valorVenda": 20.8,
+    "lucro": 2
+  },
+  {
+    "codigo": "7891055798331",
+    "nome": "Saco de Lixo C/10 Condor 30L",
+    "preco": 3.99,
+    "estoque": 5,
+    "valorVenda": 5.99,
+    "lucro": 2
+  },
+  {
+    "codigo": "7891055798348",
+    "nome": "Saco de Lixo C/10 Condor 50L",
+    "preco": 4.63,
+    "estoque": 6,
+    "valorVenda": 6.99,
+    "lucro": 2.36
+  },
+  {
+    "codigo": "7898226514714",
+    "nome": "Saco de Lixo Embalixo 50L",
+    "preco": 13.9,
+    "estoque": 1,
+    "valorVenda": 15.9,
+    "lucro": 2
+  },
+  {
+    "codigo": "7898226514721",
+    "nome": "Saco Emba Lixo 100L 50Uni",
+    "preco": 13.9,
+    "estoque": 1,
+    "valorVenda": 15.9,
+    "lucro": 1
+  },
+  {
+    "codigo": "7898226513915",
+    "nome": "Saco Emba Lixo 30L 50Uni",
+    "preco": 6.99,
+    "estoque": 0,
+    "valorVenda": 9.99,
+    "lucro": 1.99
+  },
+  {
+    "codigo": "7898226519351",
+    "nome": "Saco Emba Lixo 50L 100Uni",
+    "preco": 18.5,
+    "estoque": 0,
+    "valorVenda": 21.5,
+    "lucro": 0.18
+  },
+  {
+    "codigo": "7896110100814",
+    "nome": "Sal Grosso Sal Lebre 1kg",
+    "preco": 2.59,
+    "estoque": 1,
+    "valorVenda": 3.5,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7896035210001",
+    "nome": "Sal Refinado Cisne 1Kg",
+    "preco": 3.29,
+    "estoque": 6,
+    "valorVenda": 3.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7892840823177",
+    "nome": "Salgadinho Cebola Fofura",
+    "preco": 1.69,
+    "estoque": 1,
+    "valorVenda": 2.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7892840823061",
+    "nome": "Salgadinho Presunto Fandangos 60g",
+    "preco": 4.99,
+    "estoque": 3,
+    "valorVenda": 5.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7892840823214",
+    "nome": "Salgadinho Queijo Fofura",
+    "preco": 1.99,
+    "estoque": 4,
+    "valorVenda": 2.99,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7892840822309",
+    "nome": "Salgadinho Requeijão Elma Chips 40g",
+    "preco": 3.25,
+    "estoque": 0,
+    "valorVenda": 4.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7891164005108",
+    "nome": "Salsicha Hot Dog Aurora 3k",
+    "preco": 26.7,
+    "estoque": 1,
+    "valorVenda": 29.7,
+    "lucro": 2
+  },
+  {
+    "codigo": "7891527977035",
+    "nome": "Salsicha Hot Dog Copacol 3kg",
+    "preco": 24.5,
+    "estoque": 2,
+    "valorVenda": 28.5,
+    "lucro": 2
+  },
+  {
+    "codigo": "7891022861112",
+    "nome": "Sapólio Cremoso 450ml",
+    "preco": 16.5,
+    "estoque": 1,
+    "valorVenda": 18.5,
+    "lucro": 0.8
+  },
+  {
+    "codigo": "7891167021013",
+    "nome": "Sardinha C/Óleo Gomes Costa",
+    "preco": 4.99,
+    "estoque": 2,
+    "valorVenda": 5.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7896114900045",
+    "nome": "Sardinha com Molho de Tomate Pescador",
+    "preco": 4.79,
+    "estoque": 0,
+    "valorVenda": 5.99,
+    "lucro": 1.01
+  },
+  {
+    "codigo": "7891167099678",
+    "nome": "Sardinha Ralada em Óleo 88",
+    "preco": 3.79,
+    "estoque": 3,
+    "valorVenda": 5.69,
+    "lucro": 1
+  },
+  {
+    "codigo": "7891167099685",
+    "nome": "Sardinha Ralada Tomate 88",
+    "preco": 3.69,
+    "estoque": 0,
+    "valorVenda": 5.69,
+    "lucro": 2
+  },
+  {
+    "codigo": "7891132001101",
+    "nome": "Sazon Nordeste",
+    "preco": 5.19,
+    "estoque": 0,
+    "valorVenda": 6.5,
+    "lucro": 1.31
+  },
+  {
+    "codigo": "7891132083015",
+    "nome": "Sazon Nordeste 40g",
+    "preco": 4.29,
+    "estoque": 1,
+    "valorVenda": 6.5,
+    "lucro": 2.21
+  },
+  {
+    "codigo": "7891024182475",
+    "nome": "Shampoo 2 em 1 Azul Darling 350",
+    "preco": 6.9,
+    "estoque": 1,
+    "valorVenda": 9.9,
+    "lucro": 1.31
+  },
+  {
+    "codigo": "7500435154239",
+    "nome": "Shampoo Bambu Pantene 400ml",
+    "preco": 23.9,
+    "estoque": 1,
+    "valorVenda": 27.9,
+    "lucro": 1.31
+  },
+  {
+    "codigo": "7891150055162",
+    "nome": "Shampoo Brilho Dove 400ml",
+    "preco": 25.9,
+    "estoque": 1,
+    "valorVenda": 29.9,
+    "lucro": 1.01
+  },
+  {
+    "codigo": "7891010980061",
+    "nome": "Shampoo Cheirinho Prolçongado Kids Johnsons",
+    "preco": 10.99,
+    "estoque": 1,
+    "valorVenda": 12.99,
+    "lucro": 2
+  },
+  {
+    "codigo": "7500435209748",
+    "nome": "Shampoo Equilíbrio Pantene 510ml",
+    "preco": 25.9,
+    "estoque": 2,
+    "valorVenda": 29.9,
+    "lucro": 2.11
+  },
+  {
+    "codigo": "7896235353348",
+    "nome": "Shampoo Laranja Monange 325ml",
+    "preco": 8.45,
+    "estoque": 1,
+    "valorVenda": 11.45,
+    "lucro": 3.01
+  },
+  {
+    "codigo": "7501001165246",
+    "nome": "Shampoo Liso Extremo Pantene 400ml",
+    "preco": 19,
+    "estoque": 0,
+    "valorVenda": 23.9,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7500435232838",
+    "nome": "Shampoo Queratina Pantene 510ml",
+    "preco": 25.9,
+    "estoque": 1,
+    "valorVenda": 29.9,
+    "lucro": 0.28
+  },
+  {
+    "codigo": "7891150095588",
+    "nome": "Shampoo Repair Dove 350ml",
+    "preco": 24.49,
+    "estoque": 3,
+    "valorVenda": 27.5,
+    "lucro": 1.05
+  },
+  {
+    "codigo": "7891024180877",
+    "nome": "Shampoo Rosa Darling 350ml",
+    "preco": 6.9,
+    "estoque": 1,
+    "valorVenda": 9.9,
+    "lucro": 3
+  },
+  {
+    "codigo": "7896235353379",
+    "nome": "Shampoo Rosa Monange 325ml",
+    "preco": 8.45,
+    "estoque": 0,
+    "valorVenda": 11.45,
+    "lucro": 1.61
+  },
+  {
+    "codigo": "7891024181072",
+    "nome": "Shampoo Roxo Darling 350ml",
+    "preco": 6.9,
+    "estoque": 1,
+    "valorVenda": 9.9,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7891150037397",
+    "nome": "Shampoo Seda Ceramidas 325ml",
+    "preco": 13.9,
+    "estoque": 3,
+    "valorVenda": 16.9,
+    "lucro": 1
+  },
+  {
+    "codigo": "7891150065567",
+    "nome": "Shampoo Verde Seda 425ml",
+    "preco": 13.5,
+    "estoque": 0,
+    "valorVenda": 16.5,
+    "lucro": 1
+  },
+  {
+    "codigo": "7894904197712",
+    "nome": "Sobrecoxa Seara 1kg",
+    "preco": 14.9,
+    "estoque": 2,
+    "valorVenda": 16.9,
+    "lucro": 1
+  },
+  {
+    "codigo": "7893000005976",
+    "nome": "Sobrecoxas Sadia 1K",
+    "preco": 12.9,
+    "estoque": 0,
+    "valorVenda": 14.9,
+    "lucro": 1.2
+  },
+  {
+    "codigo": "7891095003945",
+    "nome": "Sopão Carne Kitano 196g",
+    "preco": 6.98,
+    "estoque": 6,
+    "valorVenda": 8.99,
+    "lucro": 1.2
+  },
+  {
+    "codigo": "7891095003884",
+    "nome": "Sopão Galinha Kitano 196g",
+    "preco": 6.98,
+    "estoque": 5,
+    "valorVenda": 8.99,
+    "lucro": 2
+  },
+  {
+    "codigo": "7899975802787",
+    "nome": "Sorvete Nobrelli Nata e Chocolate 1,3l",
+    "preco": 13.9,
+    "estoque": 0,
+    "valorVenda": 15.9,
+    "lucro": 2
+  },
+  {
+    "codigo": "7899975802503",
+    "nome": "Sorvete Nobrelli Trufadinho 1,5L",
+    "preco": 28.9,
+    "estoque": 0,
+    "valorVenda": 30.9,
+    "lucro": 2
+  },
+  {
+    "codigo": "7894900681017",
+    "nome": "Sprite Lata 350ml",
+    "preco": 3.39,
+    "estoque": 0,
+    "valorVenda": 5,
+    "lucro": 0.65
+  },
+  {
+    "codigo": "7894900681000",
+    "nome": "Sprite Pet 2l",
+    "preco": 7.5,
+    "estoque": 10,
+    "valorVenda": 11,
+    "lucro": 3.5
+  },
+  {
+    "codigo": "7891515474737",
+    "nome": "Steak de Frango Sadia 1Uni",
+    "preco": 1.99,
+    "estoque": 0,
+    "valorVenda": 3.5,
+    "lucro": 2
+  },
+  {
+    "codigo": "7891515474126",
+    "nome": "Steak Perdigão 100g",
+    "preco": 1.99,
+    "estoque": 0,
+    "valorVenda": 3.5,
+    "lucro": 2
+  },
+  {
+    "codigo": "7894904003495",
+    "nome": "Steak Tradicional Seara",
+    "preco": 1.7,
+    "estoque": 4,
+    "valorVenda": 2.5,
+    "lucro": 1
+  },
+  {
+    "codigo": "7908274802104",
+    "nome": "Stileka Glittter 190g",
+    "preco": 8.9,
+    "estoque": 8,
+    "valorVenda": 13.9,
+    "lucro": 5
+  },
+  {
+    "codigo": "7896000593979",
+    "nome": "Suco Caixa de Abacaxi Maguary 1L",
+    "preco": 5.69,
+    "estoque": 0,
+    "valorVenda": 7.69,
+    "lucro": 1.51
+  },
+  {
+    "codigo": "7894900660555",
+    "nome": "Suco Caixa de Goiaba sem Açúcar Del Valle 1L",
+    "preco": 7.99,
+    "estoque": 0,
+    "valorVenda": 9.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7898341430111",
+    "nome": "Suco Caixa de Laranja Del Valle 1L",
+    "preco": 7.99,
+    "estoque": 0,
+    "valorVenda": 9.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7898341430074",
+    "nome": "Suco Caixa de Maracuja Del Valle 1L",
+    "preco": 7.99,
+    "estoque": 0,
+    "valorVenda": 9.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7898341430098",
+    "nome": "Suco Caixa de Uva Del Valle 1L",
+    "preco": 7.99,
+    "estoque": 0,
+    "valorVenda": 9.99,
+    "lucro": 1.01
+  },
+  {
+    "codigo": "7891156044016",
+    "nome": "Suco de Morango Yakult Tony 200ml",
+    "preco": 3.29,
+    "estoque": 10,
+    "valorVenda": 4.5,
+    "lucro": 1.3
+  },
+  {
+    "codigo": "7894900087130",
+    "nome": "Suco de Uva Ades 200ml",
+    "preco": 2.88,
+    "estoque": 1,
+    "valorVenda": 3.99,
+    "lucro": 0.89
+  },
+  {
+    "codigo": "7896000597250",
+    "nome": "Suco de Uva Maguary 150ml",
+    "preco": 1.19,
+    "estoque": 3,
+    "valorVenda": 2.5,
+    "lucro": 0.99
+  },
+  {
+    "codigo": "7896000530325",
+    "nome": "Suco de Uva Maguary 1L",
+    "preco": 6.29,
+    "estoque": 0,
+    "valorVenda": 7.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7896000597274",
+    "nome": "Suco Fruit Shoot Maguary Morango 150ml",
+    "preco": 1.39,
+    "estoque": 3,
+    "valorVenda": 2.5,
+    "lucro": 1.11
+  },
+  {
+    "codigo": "7896000597267",
+    "nome": "Suco Laranja Maguary 150ml",
+    "preco": 1.39,
+    "estoque": 10,
+    "valorVenda": 2.5,
+    "lucro": 1.1
+  },
+  {
+    "codigo": "7622210571601",
+    "nome": "Suco Laranja Tang 18g",
+    "preco": 1.25,
+    "estoque": 15,
+    "valorVenda": 2,
+    "lucro": 1
+  },
+  {
+    "codigo": "7894900563702",
+    "nome": "Suco Laranja Valle 200ml",
+    "preco": 1.74,
+    "estoque": 2,
+    "valorVenda": 3.5,
+    "lucro": 2.11
+  },
+  {
+    "codigo": "7894900660265",
+    "nome": "Suco Lata Goiaba Del Valle 290ml",
+    "preco": 3.59,
+    "estoque": 2,
+    "valorVenda": 5,
+    "lucro": 1.21
+  },
+  {
+    "codigo": "7894900660401",
+    "nome": "Suco Lata Manga Del Valle 290ml",
+    "preco": 3.59,
+    "estoque": 1,
+    "valorVenda": 5,
+    "lucro": 1.4
+  },
+  {
+    "codigo": "7622210571540",
+    "nome": "Suco Limão Tang 18g",
+    "preco": 1.19,
+    "estoque": 17,
+    "valorVenda": 2,
+    "lucro": 2.01
+  },
+  {
+    "codigo": "7896005404201",
+    "nome": "Suco Maguary Goiaba 1L",
+    "preco": 5.96,
+    "estoque": 5,
+    "valorVenda": 7.99,
+    "lucro": 2.03
+  },
+  {
+    "codigo": "7896000530363",
+    "nome": "Suco Maguary Maracujá 1L",
+    "preco": 5.96,
+    "estoque": 4,
+    "valorVenda": 7.99,
+    "lucro": 2.03
+  },
+  {
+    "codigo": "7622210571526",
+    "nome": "Suco Tang Manga",
+    "preco": 1.19,
+    "estoque": 2,
+    "valorVenda": 2,
+    "lucro": 1.4
+  },
+  {
+    "codigo": "0602883234475",
+    "nome": "Suco Tropical Acerola",
+    "preco": 3.5,
+    "estoque": 3,
+    "valorVenda": 5,
+    "lucro": 1.4
+  },
+  {
+    "codigo": "0602883234437",
+    "nome": "Suco Tropical Caju",
+    "preco": 3.5,
+    "estoque": 5,
+    "valorVenda": 5,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "0602883234413",
+    "nome": "Suco Tropical de Goiaba",
+    "preco": 3.5,
+    "estoque": 3,
+    "valorVenda": 5,
+    "lucro": 2
+  },
+  {
+    "codigo": "0602883234451",
+    "nome": "Suco Tropical Laranja com Acerola",
+    "preco": 3.5,
+    "estoque": 0,
+    "valorVenda": 5,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "0602883234420",
+    "nome": "Suco Tropical Maracujá",
+    "preco": 3.5,
+    "estoque": 3,
+    "valorVenda": 5,
+    "lucro": 0.9
+  },
+  {
+    "codigo": "7622210571786",
+    "nome": "Suco Uva Tang",
+    "preco": 1.25,
+    "estoque": 19,
+    "valorVenda": 2,
+    "lucro": 2
+  },
+  {
+    "codigo": "7908141503844",
+    "nome": "Super Herói Capitão América",
+    "preco": 7.9,
+    "estoque": 1,
+    "valorVenda": 9.99,
+    "lucro": 2.09
+  },
+  {
+    "codigo": "7908141503868",
+    "nome": "Super Herói Homem de Ferro",
+    "preco": 7.9,
+    "estoque": 1,
+    "valorVenda": 9.99,
+    "lucro": 2.09
+  },
+  {
+    "codigo": "7898994641421",
+    "nome": "Suspiro Fonseca 90g",
+    "preco": 4.5,
+    "estoque": 1,
+    "valorVenda": 6,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7891095029334",
+    "nome": "Tapioca Semi Pronta Yoki 500g",
+    "preco": 8.55,
+    "estoque": 5,
+    "valorVenda": 9.55,
+    "lucro": 1
+  },
+  {
+    "codigo": "7894904263066",
+    "nome": "Tekitos Queijo Seara 1kg",
+    "preco": 19.5,
+    "estoque": 1,
+    "valorVenda": 22.5,
+    "lucro": 3
+  },
+  {
+    "codigo": "7894904691005",
+    "nome": "Tekitos Tradicional Seara 1kg",
+    "preco": 19.5,
+    "estoque": 0,
+    "valorVenda": 22.5,
+    "lucro": 3
+  },
+  {
+    "codigo": "7891700012102",
+    "nome": "Tempero Arisco Alho e Sal",
+    "preco": 7.65,
+    "estoque": 0,
+    "valorVenda": 8.65,
+    "lucro": 2.04
+  },
+  {
+    "codigo": "7891132019281",
+    "nome": "Tempero Sazon Carnes 60g",
+    "preco": 3.99,
+    "estoque": 3,
+    "valorVenda": 6.5,
+    "lucro": 1.8
+  },
+  {
+    "codigo": "7891132019274",
+    "nome": "Tempero Sazon Frango 60g",
+    "preco": 5.45,
+    "estoque": 0,
+    "valorVenda": 6.5,
+    "lucro": 1.09
+  },
+  {
+    "codigo": "7891132019403",
+    "nome": "Tempero Sazon Legumes 60g",
+    "preco": 5.45,
+    "estoque": 0,
+    "valorVenda": 6.5,
+    "lucro": 4
+  },
+  {
+    "codigo": "7891132019717",
+    "nome": "Tempero Sazon Massas",
+    "preco": 5.19,
+    "estoque": 2,
+    "valorVenda": 6.5,
+    "lucro": 2
+  },
+  {
+    "codigo": "7891132019731",
+    "nome": "Tempero Sazon Saladas 60g",
+    "preco": 5.45,
+    "estoque": 0,
+    "valorVenda": 6.5,
+    "lucro": 3.09
+  },
+  {
+    "codigo": "7896914002970",
+    "nome": "Toalha de Papel Klass 2Rolos",
+    "preco": 4.35,
+    "estoque": 0,
+    "valorVenda": 5.9,
+    "lucro": 0.6
+  },
+  {
+    "codigo": "7892840822606",
+    "nome": "Tocidas Costelinha com Limão 60g",
+    "preco": 1.89,
+    "estoque": 1,
+    "valorVenda": 2.99,
+    "lucro": 0.69
+  },
+  {
+    "codigo": "7894321722016",
+    "nome": "Toddynho 200ml",
+    "preco": 2.88,
+    "estoque": 7,
+    "valorVenda": 4.5,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7892840822552",
+    "nome": "Torcida Bacon 60g",
+    "preco": 1.89,
+    "estoque": 1,
+    "valorVenda": 2.99,
+    "lucro": 1.7
+  },
+  {
+    "codigo": "7892840822668",
+    "nome": "Torcida Churrasco 120g",
+    "preco": 3.49,
+    "estoque": 0,
+    "valorVenda": 5.99,
+    "lucro": 1.39
+  },
+  {
+    "codigo": "7896314709561",
+    "nome": "Vassoura Azul Santa Maria",
+    "preco": 4.99,
+    "estoque": 0,
+    "valorVenda": 6.99,
+    "lucro": 1
+  },
+  {
+    "codigo": "7896001020030",
+    "nome": "Vassoura Brilhus",
+    "preco": 6.9,
+    "estoque": 0,
+    "valorVenda": 8.9,
+    "lucro": 2.11
+  },
+  {
+    "codigo": "7891055020081",
+    "nome": "Vassoura Madri Condor",
+    "preco": 7.49,
+    "estoque": 7,
+    "valorVenda": 10.49,
+    "lucro": 3
+  },
+  {
+    "codigo": "7891055013380",
+    "nome": "Vassoura Master Chef",
+    "preco": 11.99,
+    "estoque": 4,
+    "valorVenda": 15.9,
+    "lucro": 3.91
+  },
+  {
+    "codigo": "7891055003138",
+    "nome": "Vassoura Preta Condor",
+    "preco": 16.99,
+    "estoque": 0,
+    "valorVenda": 18.99,
+    "lucro": 0.81
+  },
+  {
+    "codigo": "7891055006771",
+    "nome": "Vassoura Uso Interno Condor",
+    "preco": 18.99,
+    "estoque": 6,
+    "valorVenda": 22.9,
+    "lucro": 3.91
+  },
+  {
+    "codigo": "7891035215537",
+    "nome": "Veja Cozinha Desengordurante",
+    "preco": 16.2,
+    "estoque": 1,
+    "valorVenda": 17.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7896048284792",
+    "nome": "Vinagre de Ácool Vitalia 750ml",
+    "preco": 1.95,
+    "estoque": 0,
+    "valorVenda": 2.99,
+    "lucro": 1.5
+  },
+  {
+    "codigo": "7896048200105",
+    "nome": "Vinagre Maçã Castelo 750ml",
+    "preco": 8.79,
+    "estoque": 1,
+    "valorVenda": 9.99,
+    "lucro": 2.99
+  },
+  {
+    "codigo": "7891962036991",
+    "nome": "Wafer Chocolate com Avelã Bauducco",
+    "preco": 3.49,
+    "estoque": 0,
+    "valorVenda": 3.99,
+    "lucro": 3
+  }
+]

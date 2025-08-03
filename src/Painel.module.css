@@ -1,0 +1,112 @@
+.painelContainer {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, #59c28c 50%, #00a650 50%);
+  display: flex;
+  flex-direction: column;
+  padding-top: 20px;
+}
+
+/* Restante igual ao seu */
+.opcoes {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.opcao {
+  background-color: #1a9053;
+  border-radius: 10px;
+  padding: 20px;
+  width: 180px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.opcao:hover {
+  background-color: #006c38;
+}
+
+.opcao i {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.opcao span {
+  font-size: 14px;
+}
+
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 15px;
+}
+
+.modal {
+  background: white;
+  padding: 20px 20px 20px 20px;
+  border-radius: 10px;
+  width: 320px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  padding-top: 0px;
+  
+  position: fixed;     /* para ficar fixo na tela */
+  top: 50%;            /* posicione no meio vertical */
+  left: 50%;           /* posicione no meio horizontal */
+  transform: translate(-50%, -50%);  /* ajuste para centralizar exatamente */
+}
+
+
+.modal input,
+.modal select {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 4px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.modalButtons{
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+  /* sem margin aqui */
+}
+
+.modalButtons {
+  display: flex;      /* Alinha os botões em linha */
+  gap: 10px;          /* Espaçamento entre botões */
+  justify-content: center; /* Centraliza os botões */
+  margin-top: 15px;   /* Espaço acima do grupo, opcional */
+}
+
+.modalButtons button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #0a9b56; /* Cor dos botões */
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.modal {
+  /* seus estilos já existentes */
+  
+  text-align: left; /* Alinha todo o texto à esquerda */
+}
